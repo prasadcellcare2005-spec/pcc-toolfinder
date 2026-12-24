@@ -1,0 +1,13 @@
+{
+    "name": "pcc-toolfinder",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "PCC ToolFinder - free which-tool-supports-your-model lookup for PCC Academy",
+    "scripts": {
+          "scrape": "node scraper/scrape.mjs"
+    },
+    "dependencies": {
+          "cheerio": "^1.0.0",
+          "playwright": "^1.49.0"
+    }
+}
