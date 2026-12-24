@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCC ToolFinder — Which tool supports your model</title>
+<meta name="description" content="Free lookup: which GSM tool supports FRP, Factory Reset, Flash & Screen Lock for your phone model. By PCC Prasad Cellcare Academy, Visakhapatnam.">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6f8,#0c1116);--card:light-dark(#fff,#141b22);--ink:light-dark(#0e1a24,#e9eef2);
+--mut:light-dark(#5a6b78,#8ea0ac);--line:light-dark(#e2e8ec,#223040);
+--brand:#0a6b4a;--brand2:#0fa36b;--accent:#ff6a3d;--lime:#d9f468;--chip:light-dark(#eef4f1,#17242b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+header.top{background:linear-gradient(135deg,var(--brand),#064a33);color:#fff}
+.bar{display:flex;align-items:center;gap:12px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
+.logo .mark{width:40px;height:40px;border-radius:10px;background:#fff;color:var(--brand);display:grid;place-items:center;font-weight:900;font-size:17px}
+.logo small{display:block;font-weight:600;font-size:11px;opacity:.85}
+.bar .sp{flex:1}.bar a.na{color:#fff;text-decoration:none;font-size:14px;font-weight:600;opacity:.92;padding:6px 10px;border-radius:8px}
+.bar a.na:hover{background:rgba(255,255,255,.12)}
+.theme{background:rgba(255,255,255,.14);border:0;color:#fff;width:38px;height:38px;border-radius:9px;font-size:16px;cursor:pointer}
+@media(max-width:720px){.bar a.na{display:none}}
+.hero{padding:30px 0 34px}.kick{font-size:12px;font-weight:800;letter-spacing:2px;color:var(--lime)}
+.hero h1{margin:8px 0 6px;font-size:clamp(26px,5vw,40px);line-height:1.08}.hero p{margin:0 0 18px;opacity:.92;max-width:640px;font-size:15px}
+.search{display:flex;gap:8px;background:#fff;border-radius:14px;padding:8px;max-width:680px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.search input{flex:1;border:0;outline:0;font-size:16px;padding:10px 12px;background:transparent;color:#0e1a24}
+.search button{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:0 22px;font-weight:800;font-size:15px;cursor:pointer}
+.verify{margin-top:12px;display:flex;align-items:center;gap:8px;font-size:13px;opacity:.9}.verify b{background:var(--accent);color:#fff;padding:2px 8px;border-radius:6px;font-size:12px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:-18px 0 8px;position:relative;z-index:2}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.stat b{display:block;font-size:24px;color:var(--brand2);line-height:1}.stat span{font-size:12px;color:var(--mut)}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+section{padding:26px 0}h2{font-size:20px;margin:0 0 14px;display:flex;gap:8px;align-items:center}h2 small{font-weight:500;font-size:13px;color:var(--mut)}
+.results{display:grid;gap:12px}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.rhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:4px}.rhead h3{margin:0;font-size:18px}
+.code{font-size:13px;color:var(--mut);font-weight:600}.badge{margin-left:auto;background:var(--accent);color:#fff;font-size:11px;font-weight:800;padding:3px 9px;border-radius:20px}
+.brandtag{font-size:11px;color:var(--brand2);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.toolrow{display:grid;grid-template-columns:150px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line);align-items:center}
+.toolrow:first-of-type{border-top:0}.tname{font-weight:800}.tmode{font-size:12px;color:var(--mut);font-weight:600}
+.ops{display:flex;flex-wrap:wrap;gap:6px}.op{font-size:12px;background:var(--chip);border:1px solid var(--line);padding:3px 9px;border-radius:20px;font-weight:600}
+.op.frp{border-color:var(--accent);color:var(--accent)}
+.vrow{display:flex;align-items:center;gap:12px;margin-top:10px;flex-wrap:wrap}
+.vbtn{background:var(--brand);color:#fff;border:0;border-radius:9px;padding:7px 14px;font-weight:700;font-size:13px;cursor:pointer;text-decoration:none}
+.vbtn.sec{background:transparent;color:var(--brand2);border:1px solid var(--brand2)}.vcount{font-size:13px;color:var(--mut)}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center;color:var(--mut)}.empty a{color:var(--brand2);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer}.tile:hover{border-color:var(--brand2)}
+.tile b{display:block;font-size:15px}.tile span{font-size:12px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.tchip{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600;cursor:pointer}.tchip b{color:var(--brand2)}
+.cta{background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;border-radius:16px;padding:22px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.cta h3{margin:0 0 4px;font-size:20px}.cta p{margin:0;opacity:.92;font-size:14px}.cta .btns{display:flex;gap:10px;flex-wrap:wrap}
+.cta a{background:#fff;color:var(--brand);text-decoration:none;font-weight:800;font-size:14px;padding:10px 16px;border-radius:10px;white-space:nowrap}.cta a.wa{background:#25d366;color:#fff}
+@media(max-width:640px){.cta{grid-template-columns:1fr}.toolrow{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mut);font-size:13px}footer b{color:var(--ink)}
+.note{font-size:12px;color:var(--mut);margin-top:6px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <div class="logo"><span class="mark">PCC</span><span>PCC ToolFinder<small>PRASAD CELLCARE ACADEMY · VIZAG</small></span></div>
+    <span class="sp"></span>
+    <a class="na" href="#brands">Brands</a><a class="na" href="#tools">Tools</a>
+    <a class="na" href="https://prasadcellcare.com" target="_blank" rel="noopener">Website</a>
+    <a class="na" href="https://www.youtube.com/@Prasadcellcare" target="_blank" rel="noopener">YouTube</a>
+    <button class="theme" id="themeBtn">◑</button>
+  </div>
+  <div class="wrap hero">
+    <div class="kick">SUPPORTED PHONES · FREE TOOL</div>
+    <h1>Mee phone ki ఏ tool pani chestundo kanukkోండి</h1>
+    <p>Model type cheyyandi — FRP, Factory Reset, Flash, Screen Lock ఏ tool lo, ఏ mode lo support చేస్తుందో చూపిస్తుంది. PCC lab lo verify చేసిన results కి ⭐ PCC Verified.</p>
+    <div class="search"><input id="q" placeholder="Model raయండి — A14, SM-A145F, Redmi Note 13, iPhone 11" autocomplete="off"><button id="go">Check</button></div>
+    <div class="verify"><b>⭐ PCC VERIFIED</b> = మా shop lo nijam ga chesina pani · <span id="liveNote">Loading…</span></div>
+  </div>
+</header>
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b id="sModels">0</b><span>phone models</span></div>
+    <div class="stat"><b id="sTools">0</b><span>tools</span></div>
+    <div class="stat"><b id="sBrands">0</b><span>brands</span></div>
+    <div class="stat"><b id="sVerified">0</b><span>⭐ PCC verified</span></div>
+  </div>
+  <section id="resultWrap" style="display:none"><h2>Results <small id="resultFor"></small></h2><div class="results" id="results"></div></section>
+  <section id="browse"><h2>🔥 Trending <small>technicians confirm chేసినవి</small></h2><div class="chips" id="trending"></div></section>
+  <section id="brands"><h2>Browse by brand</h2><div class="grid" id="brandGrid"></div></section>
+  <section id="tools"><h2>Browse by tool</h2><div class="grid" id="toolGrid"></div></section>
+  <section>
+    <div class="cta">
+      <div><h3>Phone repair / unlock కావాలా? Course nerchukోవాలా?</h3>
+      <p>Repair & software unlock: 96669 77766 · PCC Academy admissions: 99499 48994 · Daba Gardens, Visakhapatnam</p></div>
+      <div class="btns">
+        <a class="wa" href="https://wa.me/919666977766?text=Hi%20PCC%2C%20repair%20kavali" target="_blank" rel="noopener">WhatsApp Repair</a>
+        <a href="https://wa.me/919949948994?text=Hi%20PCC%20Academy%2C%20course%20details%20kavali" target="_blank" rel="noopener">Join Academy</a>
+      </div>
+    </div>
+    <p class="note">Tool names (UnlockTool, Chimera, TSM…) వాటి companies trademarks; PCC ToolFinder వాటి part kాదు. ప్రతి row daగ్గర source tag ఉంటుంది. Ownership verify చేసిన devices మీదే వాడండి. IMEI functions లేవు. Final support ఎప్పుడూ tool లోపల confirm చేసుకోండి.</p>
+  </section>
+</div>
+<footer><div class="wrap"><b>PCC ToolFinder</b> — free learning tool from PCC Prasad Cellcare Academy (ISO · MSME · TSSC). Prasad Cell Care, Daba Gardens, Visakhapatnam 530020 · <a href="https://prasadcellcare.com" target="_blank" rel="noopener">prasadcellcare.com</a></div></footer>
+
+<script>
+// Optional: set to your Cloudflare Worker URL to enable live staff-add + shared votes.
+// Leave "" to run fully static (votes saved locally in each browser).
+const API_BASE = "";
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tb=document.getElementById('themeBtn');
+tb.onclick=()=>{const r=document.documentElement,cur=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'),nx=cur==='dark'?'light':'dark';r.setAttribute('data-theme',nx);try{localStorage.setItem('pcc-theme',nx)}catch(e){}};
+try{const s=localStorage.getItem('pcc-theme');if(s)document.documentElement.setAttribute('data-theme',s)}catch(e){}
+
+let MODELS=[],localVotes={};
+try{localVotes=JSON.parse(localStorage.getItem('pcc-votes')||'{}')}catch(e){}
+const idOf=m=>(m.brand+'-'+(m.code||m.name)).toLowerCase().replace(/[^a-z0-9]+/g,'-');
+const voteOf=m=>((m.votes||0)+(localVotes[idOf(m)]||0));
+
+async function load(){
+  const note=document.getElementById('liveNote');
+  try{
+    const r=await fetch('./data/models.json',{cache:'no-store'});
+    const j=await r.json();
+    MODELS=j.models||[];
+    const d=j.updatedAt?new Date(j.updatedAt):null;
+    note.textContent=d?('Live · last update '+d.toLocaleDateString('en-IN',{day:'numeric',month:'short'})):'Live data';
+  }catch(e){note.textContent='Data load avvaledu';}
+  renderStats();renderBrowse();
+}
+function renderStats(){
+  const brands=new Set(MODELS.map(m=>m.brand)),tools=new Set();MODELS.forEach(m=>m.tools.forEach(t=>tools.add(t.t)));
+  sModels.textContent=MODELS.length;sTools.textContent=tools.size;sBrands.textContent=brands.size;sVerified.textContent=MODELS.filter(m=>m.verified).length;
+}
+function card(m){
+  const rows=m.tools.map(t=>`<div class="toolrow"><div><div class="tname">${esc(t.t)}</div><div class="tmode">${esc(t.mode||'')}</div></div><div class="ops">${(t.ops||[]).map(o=>`<span class="op ${/frp/i.test(o)?'frp':''}">${esc(o)}</span>`).join('')}</div></div>`).join('');
+  const badge=m.verified?'<span class="badge">⭐ PCC VERIFIED</span>':'';
+  return `<div class="rcard"><div class="rhead"><span class="brandtag">${esc(m.brand)}</span></div>
+  <div class="rhead"><h3>${esc(m.name)}</h3><span class="code">${esc(m.code||'')}</span>${badge}</div>${rows}
+  <div class="vrow"><button class="vbtn" data-v="${esc(idOf(m))}">👍 Pani అయింది</button>
+  <span class="vcount">${voteOf(m)} technicians confirm chేశారు</span>
+  <a class="vbtn sec" href="https://wa.me/919666977766?text=${encodeURIComponent(m.brand+' '+m.name+' '+(m.code||'')+' — repair/unlock kavali')}" target="_blank" rel="noopener">WhatsApp PCC</a></div></div>`;
+}
+let curQ='';const resultWrap=document.getElementById('resultWrap'),resultsEl=document.getElementById('results'),resultFor=document.getElementById('resultFor');
+function doSearch(q){
+  curQ=q;const n=q.trim().toLowerCase();if(!n){resultWrap.style.display='none';return;}
+  const hits=MODELS.filter(m=>(m.name+' '+(m.code||'')+' '+m.brand).toLowerCase().includes(n)).sort((a,b)=>(b.verified-a.verified)||(voteOf(b)-voteOf(a)));
+  resultWrap.style.display='';resultFor.textContent='"'+q+'" ('+hits.length+')';
+  resultsEl.innerHTML=hits.length?hits.map(card).join(''):`<div class="empty">Ee model inka list lo lేదు.<br><a href="https://wa.me/919949948994?text=${encodeURIComponent(q+' — ToolFinder lo add cheయండి')}" target="_blank" rel="noopener">WhatsApp lo PCC కి cheppandి</a>, add చేస్తాం.</div>`;
+  resultsEl.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>vote(b));
+  resultWrap.scrollIntoView({behavior:'smooth',block:'start'});
+}
+async function vote(b){
+  const id=b.getAttribute('data-v');
+  if(API_BASE){try{await fetch(API_BASE+'/vote',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id})});}catch(e){}}
+  localVotes[id]=(localVotes[id]||0)+1;try{localStorage.setItem('pcc-votes',JSON.stringify(localVotes))}catch(e){}
+  b.textContent='👍 Thanks!';b.disabled=true;
+}
+function renderBrowse(){
+  const tr=[...MODELS].sort((a,b)=>voteOf(b)-voteOf(a)).slice(0,10);
+  document.getElementById('trending').innerHTML=tr.map(m=>`<span class="tchip" data-q="${esc(m.name)}">${esc(m.brand)} ${esc(m.name)} <b>👍 ${voteOf(m)}</b></span>`).join('');
+  const bc={};MODELS.forEach(m=>bc[m.brand]=(bc[m.brand]||0)+1);
+  document.getElementById('brandGrid').innerHTML=Object.entries(bc).sort((a,b)=>b[1]-a[1]).map(([b,c])=>`<div class="tile" data-q="${esc(b)}"><b>${esc(b)}</b><span>${c} models</span></div>`).join('');
+  const tc={};MODELS.forEach(m=>m.tools.forEach(t=>tc[t.t]=(tc[t.t]||0)+1));
+  document.getElementById('toolGrid').innerHTML=Object.entries(tc).sort((a,b)=>b[1]-a[1]).map(([t,c])=>`<div class="tile" data-q="${esc(t)}"><b>${esc(t)}</b><span>${c} models</span></div>`).join('');
+  document.querySelectorAll('[data-q]').forEach(el=>el.onclick=()=>{const q=el.getAttribute('data-q');document.getElementById('q').value=q;doSearch(q);});
+}
+document.getElementById('go').onclick=()=>doSearch(document.getElementById('q').value);
+document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch(e.target.value)});
+load();
+</script>
+</body>
+</html>
