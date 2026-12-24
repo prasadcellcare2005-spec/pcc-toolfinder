@@ -72,10 +72,10 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mut);font-siz
   </div>
   <div class="wrap hero">
     <div class="kick">SUPPORTED PHONES · FREE TOOL</div>
-    <h1>Mee phone ki ఏ tool pani chestundo kanukkోండి</h1>
-    <p>Model type cheyyandi — FRP, Factory Reset, Flash, Screen Lock ఏ tool lo, ఏ mode lo support చేస్తుందో చూపిస్తుంది. PCC lab lo verify చేసిన results కి ⭐ PCC Verified.</p>
-    <div class="search"><input id="q" placeholder="Model raయండి — A14, SM-A145F, Redmi Note 13, iPhone 11" autocomplete="off"><button id="go">Check</button></div>
-    <div class="verify"><b>⭐ PCC VERIFIED</b> = మా shop lo nijam ga chesina pani · <span id="liveNote">Loading…</span></div>
+    <h1>మీ ఫోన్‌కి ఏ Tool పని చేస్తుందో కనుక్కోండి</h1>
+    <p>Model టైప్ చేయండి — ఏ Tool, ఏ mode (BROM / EDL / Download) లో FRP, Factory Reset, Flash, Screen Lock support చేస్తుందో చూపిస్తుంది. PCC lab లో verify చేసిన వాటికి ⭐ PCC Verified.</p>
+    <div class="search"><input id="q" placeholder="Model టైప్ చేయండి — A14, SM-A145F, Redmi Note 13, iPhone 11" autocomplete="off"><button id="go">Check</button></div>
+    <div class="verify"><b>⭐ PCC VERIFIED</b> = మా shop లో నిజంగా చేసిన పని · <span id="liveNote">Loading…</span></div>
   </div>
 </header>
 <div class="wrap">
@@ -86,19 +86,19 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mut);font-siz
     <div class="stat"><b id="sVerified">0</b><span>⭐ PCC verified</span></div>
   </div>
   <section id="resultWrap" style="display:none"><h2>Results <small id="resultFor"></small></h2><div class="results" id="results"></div></section>
-  <section id="browse"><h2>🔥 Trending <small>technicians confirm chేసినవి</small></h2><div class="chips" id="trending"></div></section>
+  <section id="browse"><h2>🔥 Trending <small>technicians confirm చేసినవి</small></h2><div class="chips" id="trending"></div></section>
   <section id="brands"><h2>Browse by brand</h2><div class="grid" id="brandGrid"></div></section>
   <section id="tools"><h2>Browse by tool</h2><div class="grid" id="toolGrid"></div></section>
   <section>
     <div class="cta">
-      <div><h3>Phone repair / unlock కావాలా? Course nerchukోవాలా?</h3>
+      <div><h3>Phone repair / unlock కావాలా? Course నేర్చుకోవాలా?</h3>
       <p>Repair & software unlock: 96669 77766 · PCC Academy admissions: 99499 48994 · Daba Gardens, Visakhapatnam</p></div>
       <div class="btns">
         <a class="wa" href="https://wa.me/919666977766?text=Hi%20PCC%2C%20repair%20kavali" target="_blank" rel="noopener">WhatsApp Repair</a>
         <a href="https://wa.me/919949948994?text=Hi%20PCC%20Academy%2C%20course%20details%20kavali" target="_blank" rel="noopener">Join Academy</a>
       </div>
     </div>
-    <p class="note">Tool names (UnlockTool, Chimera, TSM…) వాటి companies trademarks; PCC ToolFinder వాటి part kాదు. ప్రతి row daగ్గర source tag ఉంటుంది. Ownership verify చేసిన devices మీదే వాడండి. IMEI functions లేవు. Final support ఎప్పుడూ tool లోపల confirm చేసుకోండి.</p>
+    <p class="note">Tool names (UnlockTool, Chimera, TSM…) ఆయా companies trademarks; PCC ToolFinder వాటిలో భాగం కాదు. ప్రతి row దగ్గర source tag ఉంటుంది. Ownership verify చేసిన devices మీదే వాడండి. IMEI functions లేవు. Final support ఎప్పుడూ tool లోపల confirm చేసుకోండి.</p>
   </section>
 </div>
 <footer><div class="wrap"><b>PCC ToolFinder</b> — free learning tool from PCC Prasad Cellcare Academy (ISO · MSME · TSSC). Prasad Cell Care, Daba Gardens, Visakhapatnam 530020 · <a href="https://prasadcellcare.com" target="_blank" rel="noopener">prasadcellcare.com</a></div></footer>
@@ -138,8 +138,8 @@ function card(m){
   const badge=m.verified?'<span class="badge">⭐ PCC VERIFIED</span>':'';
   return `<div class="rcard"><div class="rhead"><span class="brandtag">${esc(m.brand)}</span></div>
   <div class="rhead"><h3>${esc(m.name)}</h3><span class="code">${esc(m.code||'')}</span>${badge}</div>${rows}
-  <div class="vrow"><button class="vbtn" data-v="${esc(idOf(m))}">👍 Pani అయింది</button>
-  <span class="vcount">${voteOf(m)} technicians confirm chేశారు</span>
+  <div class="vrow"><button class="vbtn" data-v="${esc(idOf(m))}">👍 పని అయింది</button>
+  <span class="vcount">${voteOf(m)} మంది confirm చేశారు</span>
   <a class="vbtn sec" href="https://wa.me/919666977766?text=${encodeURIComponent(m.brand+' '+m.name+' '+(m.code||'')+' — repair/unlock kavali')}" target="_blank" rel="noopener">WhatsApp PCC</a></div></div>`;
 }
 let curQ='';const resultWrap=document.getElementById('resultWrap'),resultsEl=document.getElementById('results'),resultFor=document.getElementById('resultFor');
@@ -147,7 +147,7 @@ function doSearch(q){
   curQ=q;const n=q.trim().toLowerCase();if(!n){resultWrap.style.display='none';return;}
   const hits=MODELS.filter(m=>(m.name+' '+(m.code||'')+' '+m.brand).toLowerCase().includes(n)).sort((a,b)=>(b.verified-a.verified)||(voteOf(b)-voteOf(a)));
   resultWrap.style.display='';resultFor.textContent='"'+q+'" ('+hits.length+')';
-  resultsEl.innerHTML=hits.length?hits.map(card).join(''):`<div class="empty">Ee model inka list lo lేదు.<br><a href="https://wa.me/919949948994?text=${encodeURIComponent(q+' — ToolFinder lo add cheయండి')}" target="_blank" rel="noopener">WhatsApp lo PCC కి cheppandి</a>, add చేస్తాం.</div>`;
+  resultsEl.innerHTML=hits.length?hits.map(card).join(''):`<div class="empty">ఈ model ఇంకా list లో లేదు.<br><a href="https://wa.me/919949948994?text=${encodeURIComponent(q+' — ToolFinder లో add చేయండి')}" target="_blank" rel="noopener">WhatsApp లో PCC కి చెప్పండి</a>, add చేస్తాం.</div>`;
   resultsEl.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>vote(b));
   resultWrap.scrollIntoView({behavior:'smooth',block:'start'});
 }
