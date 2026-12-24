@@ -1,0 +1,14 @@
+{
+    "_comment": "PCC Verified + manual entries. These ALWAYS merge on top of scraped data and win on conflict. Edit this file to add models you tested in the shop. ops: FRP, Reset, Flash, Screen Lock. Keep source as PCC Verified.",
+    "models": [
+          {"brand":"Samsung","name":"Galaxy A14","code":"SM-A145F","tools":[{"t":"PCC Verified","mode":"MTK BROM","ops":["FRP","Reset","Flash"]}],"verified":true,"votes":15},
+          {"brand":"Samsung","name":"Galaxy A21s","code":"SM-A217F","tools":[{"t":"PCC Verified","mode":"Exynos","ops":["FRP","Reset","Flash"]}],"verified":true,"votes":9},
+          {"brand":"Samsung","name":"Galaxy A12","code":"SM-A125F","tools":[{"t":"PCC Verified","mode":"MTK","ops":["FRP","Reset","Flash"]}],"verified":true,"votes":7},
+          {"brand":"Vivo","name":"Y17","code":"1902","tools":[{"t":"PCC Verified","mode":"MTK BROM","ops":["FRP","Reset","Flash"]}],"verified":true,"votes":8},
+          {"brand":"Vivo","name":"Y21","code":"V2111","tools":[{"t":"PCC Verified","mode":"MTK","ops":["FRP","Reset","Flash"]}],"verified":true,"votes":6},
+          {"brand":"Xiaomi","name":"Redmi 12C","code":"earth","tools":[{"t":"PCC Verified","mode":"MTK","ops":["FRP","Reset","Flash"]}],"verified":true,"votes":4},
+          {"brand":"Oppo","name":"A17","code":"CPH2477","tools":[{"t":"PCC Verified","mode":"MTK BROM","ops":["FRP","Reset","Flash"]}],"verified":true,"votes":5},
+          {"brand":"Realme","name":"C55","code":"RMX3710","tools":[{"t":"PCC Verified","mode":"MTK BROM","ops":["FRP","Reset","Flash"]}],"verified":true,"votes":5},
+          {"brand":"Apple","name":"iPhone 11","code":"A2221","tools":[{"t":"PCC Verified","mode":"iTunes / DFU","ops":["Flash"]}],"verified":true,"votes":4}
+    ]
+}
