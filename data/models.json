@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-26T07:52:31.454Z",
+ "updatedAt": "2026-12-27T07:49:46.550Z",
  "stats": {
-  "models": 5037,
+  "models": 5042,
   "brands": 24,
   "tools": 2,
   "verified": 9
@@ -269,8 +269,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y17",
-   "code": "Y17",
+   "name": "Vivo Y71",
+   "code": "PD1731",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -285,8 +285,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y71",
-   "code": "PD1731",
+   "name": "Vivo Y17",
+   "code": "Y17",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -540,6 +540,22 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo S15e",
+   "code": "V2190A",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Screen Lock"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo V9 Youth",
    "code": "1727",
    "tools": [
@@ -566,22 +582,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo S15e",
-   "code": "V2190A",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Screen Lock"
      ]
     }
    ]
@@ -794,22 +794,6 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y65",
-   "code": "1719",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
    "name": "Vivo X70 Pro",
    "code": "V2134A",
    "tools": [
@@ -820,6 +804,22 @@
       "FRP",
       "Reset",
       "Screen Lock"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo Y65",
+   "code": "1719",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -1112,6 +1112,21 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo Y15",
+   "code": "pd1901",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo V25",
    "code": "v2202",
    "tools": [
@@ -1122,21 +1137,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo Y15",
-   "code": "pd1901",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -1207,8 +1207,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo S1 Pro",
-   "code": "1920V",
+   "name": "Vivo X60 Pro (China)",
+   "code": "V2047A",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -1216,7 +1216,7 @@
      "ops": [
       "FRP",
       "Reset",
-      "Flash"
+      "Screen Lock"
      ]
     }
    ]
@@ -1239,8 +1239,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo X60 Pro (China)",
-   "code": "V2047A",
+   "name": "Vivo S1 Pro",
+   "code": "1920V",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -1248,7 +1248,7 @@
      "ops": [
       "FRP",
       "Reset",
-      "Screen Lock"
+      "Flash"
      ]
     }
    ]
@@ -1808,8 +1808,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y21a",
-   "code": "v2149",
+   "name": "Vivo Y30",
+   "code": "1938",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -1824,8 +1824,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y30",
-   "code": "1938",
+   "name": "Vivo Y21a",
+   "code": "v2149",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -1902,12 +1902,12 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo X7plus",
-   "code": "PD1603",
+   "name": "Vivo Flair S1",
+   "code": "S1",
    "tools": [
     {
      "t": "Chimera Tool",
-     "mode": "Unisoc",
+     "mode": "Auto-detect",
      "ops": [
       "FRP",
       "Reset",
@@ -1918,12 +1918,12 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Flair S1",
-   "code": "S1",
+   "name": "Vivo X7plus",
+   "code": "PD1603",
    "tools": [
     {
      "t": "Chimera Tool",
-     "mode": "Auto-detect",
+     "mode": "Unisoc",
      "ops": [
       "FRP",
       "Reset",
@@ -1943,6 +1943,22 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo Y76 5G",
+   "code": "v2124",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -2012,8 +2028,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo S18 Pro",
-   "code": "V2344A",
+   "name": "Vivo Y69",
+   "code": "1714",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -2028,8 +2044,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y69",
-   "code": "1714",
+   "name": "Vivo S18 Pro",
+   "code": "V2344A",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -2062,22 +2078,6 @@
    "brand": "Vivo",
    "name": "Vivo V23e 5G",
    "code": "v2126",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo Y76 5G",
-   "code": "v2124",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -2219,6 +2219,21 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo Y19",
+   "code": "pd1934",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo X90 Pro",
    "code": "V2242A",
    "tools": [
@@ -2245,21 +2260,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo Y19",
-   "code": "pd1934",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -2314,8 +2314,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y71i",
-   "code": "1801",
+   "name": "Vivo Y21",
+   "code": "2111",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -2329,8 +2329,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y21",
-   "code": "2111",
+   "name": "Vivo Y71i",
+   "code": "1801",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -2498,21 +2498,6 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo V7",
-   "code": "1718",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
    "name": "Vivo Y15c",
    "code": "v2147",
    "tools": [
@@ -2591,6 +2576,21 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo Y83",
+   "code": "PD1803",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo Y3",
    "code": "v1901a",
    "tools": [
@@ -2601,21 +2601,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo Y83",
-   "code": "PD1803",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -2652,6 +2637,21 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo V3max",
+   "code": "V3MAX A",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo S17t",
    "code": "V2282A",
    "tools": [
@@ -2668,22 +2668,7 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo V3max",
-   "code": "V3MAX A",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo Stc 2020",
+   "name": "Vivo 2020",
    "code": "2020",
    "tools": [
     {
@@ -2760,22 +2745,6 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y53t",
-   "code": "V2230A",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
    "name": "Vivo Y93标准版 64g",
    "code": "PD1818B",
    "tools": [
@@ -2785,6 +2754,22 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo Y35",
+   "code": "v2230a",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -2807,21 +2792,6 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo S20 Pro",
-   "code": "V2430A",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
    "name": "Vivo Y53s",
    "code": "2058",
    "tools": [
@@ -2830,6 +2800,21 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo S20 Pro",
+   "code": "V2430A",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset",
       "Flash"
      ]
@@ -2861,6 +2846,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo V7",
+   "code": "1718",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset"
      ]
     }
@@ -3037,6 +3036,21 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo Y20A",
+   "code": "2034",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo V21e 5G",
    "code": "v2055",
    "tools": [
@@ -3054,21 +3068,6 @@
    "brand": "Vivo",
    "name": "Vivo Y67a",
    "code": "Y67A",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo Y20A",
-   "code": "2034",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -3173,6 +3172,21 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo Y15s",
+   "code": "2120",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo Y55s",
    "code": "V2164A",
    "tools": [
@@ -3219,8 +3233,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y15s",
-   "code": "2120",
+   "name": "Vivo Y93",
+   "code": "1815",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -3244,21 +3258,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo Y93",
-   "code": "1815",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -3400,20 +3399,6 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo V7 Plus",
-   "code": "1716",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
    "name": "Vivo S1",
    "code": "PD1831",
    "tools": [
@@ -3429,8 +3414,22 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y31",
-   "code": "Y31A",
+   "name": "Vivo V7 Plus",
+   "code": "1716",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo Y33s",
+   "code": "2109",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -3444,8 +3443,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y33s",
-   "code": "2109",
+   "name": "Vivo Y31",
+   "code": "Y31A",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -3520,8 +3519,22 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y01",
-   "code": "v2166",
+   "name": "Vivo V15",
+   "code": "V15",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo Y01A",
+   "code": "V2166",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -3543,20 +3556,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo V15",
-   "code": "V15",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
       "Reset"
      ]
     }
@@ -3669,6 +3668,21 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo X70 Pro",
+   "code": "V2105",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo Pd1806",
    "code": "V11I",
    "tools": [
@@ -3714,8 +3728,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo P70 Pro",
-   "code": "P70 PRO",
+   "name": "Vivo X20",
+   "code": "PD1709",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -3729,8 +3743,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo X20",
-   "code": "PD1709",
+   "name": "Vivo P70 Pro",
+   "code": "P70 PRO",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -3802,12 +3816,42 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo V2050",
+   "code": "2050",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo S1",
    "code": "V1831T",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo X9s",
+   "code": "PD1616B",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Unisoc",
      "ops": [
       "FRP",
       "Reset"
@@ -3839,21 +3883,6 @@
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo X9s",
-   "code": "PD1616B",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Unisoc",
      "ops": [
       "FRP",
       "Reset"
@@ -3906,8 +3935,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo V2050",
-   "code": "2050",
+   "name": "Vivo Z3i",
+   "code": "PD1813C",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -3965,37 +3994,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Z3i",
-   "code": "PD1813C",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
    "name": "Vivo Y02s",
    "code": "V2203",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo X70 Pro",
-   "code": "V2105",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -4023,6 +4023,20 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo Iqoo Z7i",
+   "code": "PD2230",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo Y76s",
    "code": "V2156A",
    "tools": [
@@ -4038,36 +4052,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Iqoo Z7i",
-   "code": "PD2230",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
    "name": "Vivo S1",
    "code": "1907_19",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo S10",
-   "code": "V2121A",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -4095,8 +4081,22 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo X21",
-   "code": "PD1728",
+   "name": "Vivo S10",
+   "code": "v2121a",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo Y81",
+   "code": "PD1732",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -4110,8 +4110,8 @@
   },
   {
    "brand": "Vivo",
-   "name": "Vivo Y81",
-   "code": "PD1732",
+   "name": "Vivo X21",
+   "code": "PD1728",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -4186,6 +4186,20 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo X100s Pro",
+   "code": "PD2324",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo Y52 5G",
    "code": "V2053",
    "tools": [
@@ -4223,20 +4237,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo X100s Pro",
-   "code": "PD2324",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
       "Reset"
      ]
     }
@@ -4569,6 +4569,20 @@
   },
   {
    "brand": "Vivo",
+   "name": "Vivo Z3i",
+   "code": "PD1813E",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
    "name": "Vivo T2x 5G",
    "code": "V2253",
    "tools": [
@@ -4585,20 +4599,6 @@
    "brand": "Vivo",
    "name": "Vivo X80 Lite 5G",
    "code": "V2208",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo Z3i",
-   "code": "PD1813E",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -4633,6 +4633,35 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo Y83a",
+   "code": "vivo y83a",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Vivo",
+   "name": "Vivo Y93",
+   "code": "vivo y93",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
      ]
     }
    ]
@@ -5567,7 +5596,8 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset"
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -5696,35 +5726,6 @@
    "brand": "Vivo",
    "name": "Vivo Y17",
    "code": "vivo y17",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo Y83a",
-   "code": "vivo y83a",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Vivo",
-   "name": "Vivo Y93",
-   "code": "vivo y93",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -6575,8 +6576,8 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Redmi 4A",
-   "code": "rolex",
+   "name": "Xiaomi Redmi Note 7",
+   "code": "lavender",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -6591,8 +6592,8 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Redmi Note 7",
-   "code": "lavender",
+   "name": "Xiaomi Redmi 4A",
+   "code": "rolex",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -6974,8 +6975,8 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Mi MAX 2",
-   "code": "oxygen",
+   "name": "Xiaomi Note 4",
+   "code": "MIVENDOR",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -6990,8 +6991,8 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Note 4",
-   "code": "MIVENDOR",
+   "name": "Xiaomi Mi MAX 2",
+   "code": "oxygen",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -7197,22 +7198,6 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Redmi Y3",
-   "code": "REDMI Y3",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
    "name": "Xiaomi Mi A1",
    "code": "TISSOT_SPROUT",
    "tools": [
@@ -7231,6 +7216,22 @@
    "brand": "Xiaomi",
    "name": "Xiaomi Redmi Y3",
    "code": "onc",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Xiaomi Redmi Y3",
+   "code": "REDMI Y3",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -7463,8 +7464,8 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Redmi K20",
-   "code": "davinci",
+   "name": "Xiaomi Mi 11 LE/Xiaomi 11 Lite 5G NE",
+   "code": "lisa",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -7511,8 +7512,8 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Mi 11 LE/Xiaomi 11 Lite 5G NE",
-   "code": "lisa",
+   "name": "Xiaomi Redmi K20",
+   "code": "davinci",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -7589,8 +7590,8 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Mix 2s",
-   "code": "MI MIX 2S",
+   "name": "Xiaomi Mi 5",
+   "code": "gemini",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -7605,23 +7606,8 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Mi CC 9e",
-   "code": "laurus",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi Mi 5",
-   "code": "gemini",
+   "name": "Xiaomi Mix 2s",
+   "code": "MI MIX 2S",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -7644,6 +7630,21 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Xiaomi Mi CC 9e",
+   "code": "laurus",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset",
       "Flash"
      ]
@@ -7714,6 +7715,22 @@
   },
   {
    "brand": "Xiaomi",
+   "name": "Xiaomi Redmi K20 Pro/Mi 9T Pro",
+   "code": "raphael",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
    "name": "Xiaomi Mi 6X",
    "code": "wayne",
    "tools": [
@@ -7732,22 +7749,6 @@
    "brand": "Xiaomi",
    "name": "Xiaomi 11T Pro",
    "code": "vili",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi Redmi K20 Pro/Mi 9T Pro",
-   "code": "raphael",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -7945,6 +7946,22 @@
   },
   {
    "brand": "Xiaomi",
+   "name": "Xiaomi Mi 6",
+   "code": "sagit",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
    "name": "Xiaomi Mi Play",
    "code": "lotus",
    "tools": [
@@ -7963,22 +7980,6 @@
    "brand": "Xiaomi",
    "name": "Xiaomi Mi 5s",
    "code": "capricorn",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi Mi 6",
-   "code": "sagit",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -8160,6 +8161,22 @@
   },
   {
    "brand": "Xiaomi",
+   "name": "Xiaomi Mi A2 Lite",
+   "code": "DAISY_SPROUT",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
    "name": "Xiaomi Mi MIX 2",
    "code": "chiron",
    "tools": [
@@ -8185,37 +8202,6 @@
      "ops": [
       "FRP",
       "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi Mi A2 Lite",
-   "code": "DAISY_SPROUT",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi Mi 11",
-   "code": "venus",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
       "Flash"
      ]
     }
@@ -8255,8 +8241,8 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Mi 9 Lite",
-   "code": "pyxis",
+   "name": "Xiaomi Mi 9",
+   "code": "cepheus",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -8271,8 +8257,8 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Mi 9",
-   "code": "cepheus",
+   "name": "Xiaomi Mi 9 Lite",
+   "code": "pyxis",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -8456,14 +8442,14 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Mi Mix 2s",
-   "code": "MIX 2S",
+   "name": "Xiaomi Mi 11",
+   "code": "venus",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "Reset",
+      "FRP",
       "Flash"
      ]
     }
@@ -8473,6 +8459,22 @@
    "brand": "Xiaomi",
    "name": "Xiaomi 12x",
    "code": "PSYCHE",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Xiaomi Mi Mix 2s",
+   "code": "MIX 2S",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -8554,20 +8556,6 @@
      "ops": [
       "FRP",
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi Pad 5",
-   "code": "nabu",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -8814,6 +8802,36 @@
   },
   {
    "brand": "Xiaomi",
+   "name": "Xiaomi Pad 5",
+   "code": "nabu",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Xiaomi Mi MIX 2S",
+   "code": "polaris",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
    "name": "Xiaomi Mi MIX",
    "code": "lithium",
    "tools": [
@@ -8860,6 +8878,22 @@
   },
   {
    "brand": "Xiaomi",
+   "name": "Xiaomi Redmi Note 9 Pro 5G/Mi 10T Lite/Mi 10i",
+   "code": "gauguin",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
    "name": "Xiaomi Redmi 4A",
    "code": "REDMI 4A",
    "tools": [
@@ -8869,22 +8903,6 @@
      "ops": [
       "FRP",
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi Mi MIX 2S",
-   "code": "polaris",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
      ]
     }
    ]
@@ -8908,22 +8926,6 @@
    "brand": "Xiaomi",
    "name": "Xiaomi Redmi Note 3 Pro Special Edition",
    "code": "kate",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi Redmi Note 9 Pro 5G/Mi 10T Lite/Mi 10i",
-   "code": "gauguin",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -9055,6 +9057,20 @@
   },
   {
    "brand": "Xiaomi",
+   "name": "Xiaomi A7 Pro",
+   "code": "ARCTIC",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
    "name": "Xiaomi Mi Mix 3",
    "code": "MI MIX 3 5G",
    "tools": [
@@ -9106,20 +9122,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi A7 Pro",
-   "code": "ARCTIC",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
      ]
     }
    ]
@@ -9215,6 +9217,20 @@
   },
   {
    "brand": "Xiaomi",
+   "name": "Xiaomi Agm A9",
+   "code": "ANDROID",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
    "name": "Xiaomi 17t Pro",
    "code": "WARHOL",
    "tools": [
@@ -9229,8 +9245,38 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Agm A9",
-   "code": "ANDROID",
+   "name": "Xiaomi Mi 11T",
+   "code": "amber_eea",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Xiaomi POCO X5 Pro 5G",
+   "code": "redwood",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Xiaomi Redmi Note 9S",
+   "code": "curtana_in1",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -9380,6 +9426,20 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Xiaomi",
+   "name": "Xiaomi Poco M4 Pro 5G",
+   "code": "evergreen_eea",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
      ]
     }
    ]
@@ -11542,50 +11602,6 @@
   },
   {
    "brand": "Xiaomi",
-   "name": "Xiaomi Mi 11T",
-   "code": "amber_eea",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi POCO X5 Pro 5G",
-   "code": "redwood",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
-   "name": "Xiaomi Redmi Note 9S",
-   "code": "curtana_in1",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Xiaomi",
    "name": "Xiaomi Redmi Note 8 Pro",
    "code": "aosp_begonia",
    "tools": [
@@ -12933,8 +12949,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno10 5G",
-   "code": "cph2531",
+   "name": "Oppo A57",
+   "code": "cph1701",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -12949,8 +12965,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A57",
-   "code": "cph1701",
+   "name": "Oppo Reno10 5G",
+   "code": "cph2531",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -13125,8 +13141,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A92",
-   "code": "cph2059",
+   "name": "Oppo A53",
+   "code": "cph2127",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -13141,8 +13157,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A53",
-   "code": "cph2127",
+   "name": "Oppo A92",
+   "code": "cph2059",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -13237,8 +13253,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno12 Pro",
-   "code": "pjw110",
+   "name": "Oppo A94",
+   "code": "cph2203",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -13253,8 +13269,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A94",
-   "code": "cph2203",
+   "name": "Oppo Reno12 Pro",
+   "code": "pjw110",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -13380,8 +13396,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A40/A3/A40m",
-   "code": "cph2669",
+   "name": "Oppo A11",
+   "code": "pchm10",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -13396,8 +13412,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A11",
-   "code": "pchm10",
+   "name": "Oppo A40/A3/A40m",
+   "code": "cph2669",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -14100,6 +14116,22 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo Reno5 K",
+   "code": "pegm10",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo A71",
    "code": "cph1717",
    "tools": [
@@ -14134,22 +14166,6 @@
    "brand": "Oppo",
    "name": "Oppo K12 Plus",
    "code": "pks110",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno5 K",
-   "code": "pegm10",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -14293,6 +14309,22 @@
    "brand": "Oppo",
    "name": "Oppo F7",
    "code": "cph1819",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Find X9 Pro",
+   "code": "cph2791",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -14466,8 +14498,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A60",
-   "code": "cph2631",
+   "name": "Oppo A77 5G",
+   "code": "cph2339",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -14482,8 +14514,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A77 5G",
-   "code": "cph2339",
+   "name": "Oppo A60",
+   "code": "cph2631",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -14516,22 +14548,6 @@
    "brand": "Oppo",
    "name": "Oppo Reno5 5G",
    "code": "OP4F1BL1",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Find X9 Pro",
-   "code": "cph2791",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -14706,22 +14722,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A5 5G",
-   "code": "cph2751",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo A7x",
    "code": "pbbm00",
    "tools": [
@@ -14753,8 +14753,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A74",
-   "code": "OP4F11L1",
+   "name": "Oppo A5 5G",
+   "code": "cph2751",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -14771,6 +14771,22 @@
    "brand": "Oppo",
    "name": "Oppo Reno5 5G",
    "code": "cph2145",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo A74",
+   "code": "OP4F11L1",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -14849,22 +14865,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A9 2020",
-   "code": "OP4B80L1",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo Reno7 Z 5G/Reno7 Lite 5G/Reno8 Lite 5G",
    "code": "cph2343",
    "tools": [
@@ -14883,6 +14883,22 @@
    "brand": "Oppo",
    "name": "Oppo A37",
    "code": "a37f",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo A9 2020",
+   "code": "OP4B80L1",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -14944,6 +14960,21 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo K10",
+   "code": "pgjm10",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo R9s",
    "code": "cph1607",
    "tools": [
@@ -14952,37 +14983,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno8 T",
-   "code": "cph2481",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo K10",
-   "code": "pgjm10",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
       "Reset",
       "Flash"
      ]
@@ -15009,6 +15009,22 @@
    "brand": "Oppo",
    "name": "Oppo Find N3 Flip",
    "code": "cph2519",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno8 T",
+   "code": "cph2481",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -15103,6 +15119,22 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo Reno5 Pro 5G",
+   "code": "cph2201",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo K13x 5G",
    "code": "cph2753",
    "tools": [
@@ -15137,22 +15169,6 @@
    "brand": "Oppo",
    "name": "Oppo A60",
    "code": "cph3669",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno5 Pro 5G",
-   "code": "cph2201",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -15467,21 +15483,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A52 中国版",
-   "code": "OP4AE7",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo Find X9s",
    "code": "cph2873",
    "tools": [
@@ -15490,6 +15491,21 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo A52 中国版",
+   "code": "OP4AE7",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset",
       "Flash"
      ]
@@ -15546,6 +15562,22 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo A6 Pro 5G",
+   "code": "cph2781",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo A52",
    "code": "pdat10",
    "tools": [
@@ -15553,6 +15585,22 @@
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Find X10 Pro Max",
+   "code": "cph2913",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
       "Flash"
      ]
     }
@@ -15592,38 +15640,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A6 Pro 5G",
-   "code": "cph2781",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Find X10 Pro Max",
-   "code": "cph2913",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo A5 (2020)",
    "code": "cph1943",
    "tools": [
@@ -15640,8 +15656,40 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo Reno 16 Fs 5G/Reno 16 F 5G",
+   "code": "cph2859",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo A79t",
    "code": "A79",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno4 Pro 中国版",
+   "code": "pdnm00",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -15687,38 +15735,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno4 Pro 中国版",
-   "code": "pdnm00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno 16 Fs 5G/Reno 16 F 5G",
-   "code": "cph2859",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo F1 Plus",
    "code": "x9009",
    "tools": [
@@ -15751,8 +15767,56 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo A11x 中国版",
+   "code": "pchm30",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno4 中国版",
+   "code": "PDPM00",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo Find N5",
    "code": "pkh110",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno14 Pro 5G",
+   "code": "cph2739",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -15798,56 +15862,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno4 中国版",
-   "code": "PDPM00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo Pehm00",
    "code": "peht00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno14 Pro 5G",
-   "code": "cph2739",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo A11x 中国版",
-   "code": "pchm30",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -15973,6 +15989,21 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo Reno 14 Pro",
+   "code": "pkz110",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo K10 Pro 5G 2022",
    "code": "pgim10",
    "tools": [
@@ -16036,6 +16067,22 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo Find X9",
+   "code": "cph2797",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo Reno3 A",
    "code": "OP4BAFL1",
    "tools": [
@@ -16045,21 +16092,6 @@
      "ops": [
       "FRP",
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno 14 Pro",
-   "code": "pkz110",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
      ]
     }
    ]
@@ -16098,13 +16130,14 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A57 5G",
-   "code": "PFTM20",
+   "name": "Oppo Reno3 Pro 5G中国版",
+   "code": "pcrm00",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
+      "FRP",
       "Reset",
       "Flash"
      ]
@@ -16121,6 +16154,21 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo A57 5G",
+   "code": "PFTM20",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset",
       "Flash"
      ]
@@ -16176,21 +16224,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno3 Pro 5G中国版",
-   "code": "pcrm00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo Reno5 A",
    "code": "A101OP",
    "tools": [
@@ -16209,22 +16242,6 @@
    "brand": "Oppo",
    "name": "Oppo Reno5 K",
    "code": "pegt10",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Find X9",
-   "code": "cph2797",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -16286,21 +16303,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A55s 5G",
-   "code": "a102op",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo Find X5 Pro",
    "code": "cph2305",
    "tools": [
@@ -16332,13 +16334,14 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno Z",
-   "code": "PCDM10",
+   "name": "Oppo A55s 5G",
+   "code": "a102op",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
+      "FRP",
       "Reset"
      ]
     }
@@ -16346,8 +16349,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo F21 Pro",
-   "code": "cph2461",
+   "name": "Oppo Reno 11 Pro",
+   "code": "pjj110",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -16356,6 +16359,20 @@
       "FRP",
       "Reset",
       "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno Z",
+   "code": "PCDM10",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
      ]
     }
    ]
@@ -16378,8 +16395,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno4 Pro 5G",
-   "code": "CPH2089",
+   "name": "Oppo F21 Pro",
+   "code": "cph2461",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -16394,8 +16411,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno 11 Pro",
-   "code": "pjj110",
+   "name": "Oppo Reno4 Pro 5G",
+   "code": "CPH2089",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -16440,8 +16457,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo F31 Pro+ 5G",
-   "code": "CPH2757",
+   "name": "Oppo Opg02 Jp Kdi",
+   "code": "OPG02_JP_KDI",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -16456,8 +16473,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Opg02 Jp Kdi",
-   "code": "OPG02_JP_KDI",
+   "name": "Oppo F31 Pro+ 5G",
+   "code": "CPH2757",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -16519,21 +16536,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno3 元气版 5G",
-   "code": "PCLM50",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo Reno13 5G",
    "code": "cph2689",
    "tools": [
@@ -16542,6 +16544,21 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno3 元气版 5G",
+   "code": "PCLM50",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset",
       "Flash"
      ]
     }
@@ -16705,6 +16722,21 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo A33",
+   "code": "OP4EEA",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo Reno3 5G 中国版",
    "code": "PDCM00",
    "tools": [
@@ -16730,21 +16762,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo A33",
-   "code": "OP4EEA",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -16829,8 +16846,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Realme  8",
-   "code": "rmx3085",
+   "name": "Oppo Reno",
+   "code": "pcam00",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -16845,8 +16862,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno",
-   "code": "pcam00",
+   "name": "Oppo Realme  8",
+   "code": "rmx3085",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -16877,14 +16894,15 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno14 5G",
-   "code": "cph2737",
+   "name": "Oppo A6x 5G",
+   "code": "cph2783",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset",
       "Flash"
      ]
     }
@@ -16892,8 +16910,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno5 Pro+ 5G",
-   "code": "pdrm00",
+   "name": "Oppo Reno14 5G",
+   "code": "cph2737",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -16921,15 +16939,14 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno4 Pro 5G",
-   "code": "OP4C87L1",
+   "name": "Oppo Reno5 Pro+ 5G",
+   "code": "pdrm00",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset",
       "Flash"
      ]
     }
@@ -16937,8 +16954,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A6x 5G",
-   "code": "cph2783",
+   "name": "Oppo Reno4 Pro 5G",
+   "code": "OP4C87L1",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -16969,6 +16986,21 @@
    "brand": "Oppo",
    "name": "Oppo A59s",
    "code": "A59ST",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo A6x 5G",
+   "code": "CPH2823",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -17037,6 +17069,21 @@
      "ops": [
       "FRP",
       "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Find X10",
+   "code": "cph2911",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
       "Flash"
      ]
     }
@@ -17120,8 +17167,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo R9 Plus",
-   "code": "X9079",
+   "name": "Oppo A6t 5G",
+   "code": "cph2853",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -17136,22 +17183,39 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A6x 5G",
-   "code": "CPH2823",
+   "name": "Oppo Reno",
+   "code": "cph1917",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "FRP"
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno",
-   "code": "cph1917",
+   "name": "Oppo Find X3",
+   "code": "pedm00",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo R9 Plus",
+   "code": "X9079",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -17175,21 +17239,6 @@
      "ops": [
       "FRP",
       "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Find X3",
-   "code": "pedm00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
       "Flash"
      ]
     }
@@ -17227,6 +17276,22 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo A15s",
+   "code": "cph2179",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo A73 5G",
    "code": "op4ee8",
    "tools": [
@@ -17242,8 +17307,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A6t 5G",
-   "code": "cph2853",
+   "name": "Oppo Reno4 5G",
+   "code": "CPH2091",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -17289,38 +17354,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A15s",
-   "code": "cph2179",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno4 5G",
-   "code": "CPH2091",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo A6 Pro",
    "code": "cph2799",
    "tools": [
@@ -17330,21 +17363,6 @@
      "ops": [
       "FRP",
       "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Find X10",
-   "code": "cph2911",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
       "Flash"
      ]
     }
@@ -17479,22 +17497,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno 10x zoom",
-   "code": "pccm00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo A73 (2020)",
    "code": "cph2099",
    "tools": [
@@ -17511,8 +17513,40 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo Reno 10x zoom",
+   "code": "pccm00",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo Find N2 Flip",
    "code": "CPH2437",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno13",
+   "code": "pkm110",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -17590,6 +17624,22 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo Find X5",
+   "code": "cph2307",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo K9s 5G 2021",
    "code": "PERM10",
    "tools": [
@@ -17638,8 +17688,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Find X5",
-   "code": "cph2307",
+   "name": "Oppo Reno 6 Pro 5G",
+   "code": "peqm00",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -17662,22 +17712,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno 6 Pro 5G",
-   "code": "peqm00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
      ]
     }
    ]
@@ -17748,21 +17782,6 @@
    "brand": "Oppo",
    "name": "Oppo K10 5G",
    "code": "CPH2337",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno13",
-   "code": "pkm110",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -17916,6 +17935,21 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo Reno 4",
+   "code": "OP4BA5L1",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo A53",
    "code": "OP5303",
    "tools": [
@@ -17946,15 +17980,15 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno 4",
-   "code": "OP4BA5L1",
+   "name": "Oppo Find X8 Ultra 卫星通信版",
+   "code": "PKU110",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset"
+      "Flash"
      ]
     }
    ]
@@ -17963,22 +17997,6 @@
    "brand": "Oppo",
    "name": "Oppo Reno4 F",
    "code": "CPH2209",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo K10 4G 2022",
-   "code": "CPH2373",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -18009,14 +18027,29 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Find X8 Ultra 卫星通信版",
-   "code": "PKU110",
+   "name": "Oppo K10 4G 2022",
+   "code": "CPH2373",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo A6s 5G",
+   "code": "plt120",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Flash"
      ]
     }
@@ -18086,20 +18119,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A6s 5G",
-   "code": "plt120",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo A3",
    "code": "padt00",
    "tools": [
@@ -18109,6 +18128,21 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo A53s",
+   "code": "6833",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -18131,14 +18165,13 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A53s",
-   "code": "6833",
+   "name": "Oppo Find X9 Pro",
+   "code": "plg110",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "Reset",
       "Flash"
      ]
     }
@@ -18222,6 +18255,21 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo Reno 2z",
+   "code": "6779",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo R17",
    "code": "cph1879",
    "tools": [
@@ -18252,27 +18300,14 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Find X9 Pro",
-   "code": "plg110",
+   "name": "Oppo K7x",
+   "code": "perm00",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno 2z",
-   "code": "6779",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
+      "FRP",
       "Reset",
       "Flash"
      ]
@@ -18297,8 +18332,8 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo K7x",
-   "code": "perm00",
+   "name": "Oppo A7 Pro 5G",
+   "code": "cph2931",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -18328,15 +18363,27 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A7 Pro 5G",
-   "code": "cph2931",
+   "name": "Oppo Find X9",
+   "code": "plj110",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "FRP",
-      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo K13 Turbo 5G",
+   "code": "plm110",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Flash"
      ]
     }
@@ -18375,34 +18422,6 @@
    "brand": "Oppo",
    "name": "Oppo Pad 3 Pro",
    "code": "OPD2401",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Find X9",
-   "code": "plj110",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo K13 Turbo 5G",
-   "code": "plm110",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -18567,6 +18586,21 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo A53 5G",
+   "code": "OP4E49",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo Reno 4z 5G",
    "code": "OP4BDCL1",
    "tools": [
@@ -18575,6 +18609,20 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo A3 4G",
+   "code": "OP4AE3",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Flash"
      ]
     }
@@ -18597,21 +18645,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A53 5G",
-   "code": "OP4E49",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo Find X2 Pro",
    "code": "OP4BA2L1",
    "tools": [
@@ -18621,20 +18654,6 @@
      "ops": [
       "FRP",
       "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo A3 4G",
-   "code": "OP4AE3",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
       "Flash"
      ]
     }
@@ -18778,6 +18797,20 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo A16",
+   "code": "cph2275",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo Reno 2 中国版",
    "code": "OP4A57",
    "tools": [
@@ -18809,20 +18842,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A16",
-   "code": "cph2275",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo Find X7 Ultra 卫星通信版",
    "code": "PHY120",
    "tools": [
@@ -18847,20 +18866,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno 10x Room",
-   "code": "CPH1921",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -18906,6 +18911,20 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno 5G",
+   "code": "cph1921",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
      ]
     }
    ]
@@ -18988,6 +19007,34 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo A3s",
+   "code": "CPH1853",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno8",
+   "code": "PGBM10",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo A72 5G",
    "code": "PDYT20",
    "tools": [
@@ -19024,34 +19071,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno8",
-   "code": "PGBM10",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo A3s",
-   "code": "CPH1853",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
       "Reset"
      ]
     }
@@ -19118,6 +19137,35 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo F33 Pro 5G",
+   "code": "CPH2835",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo A53",
+   "code": "cph2131",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo Realme 1",
    "code": "CPH1861",
    "tools": [
@@ -19127,20 +19175,6 @@
      "ops": [
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo F33 Pro 5G",
-   "code": "CPH2835",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -19177,20 +19211,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo Reno13 Pro",
-   "code": "pkk110",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo F31 Pro 5G",
    "code": "cph2763",
    "tools": [
@@ -19199,6 +19219,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno13 Pro",
+   "code": "pkk110",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
      ]
     }
    ]
@@ -19219,15 +19253,14 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A53",
-   "code": "cph2131",
+   "name": "Oppo K13 Turbo 5G",
+   "code": "cph2761",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "FRP",
-      "Reset"
+      "FRP"
      ]
     }
    ]
@@ -19248,6 +19281,20 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo F33 5G",
+   "code": "CPH2777",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo Find X2 Pro 中国版",
    "code": "OP4A7A",
    "tools": [
@@ -19256,20 +19303,6 @@
      "mode": "Auto-detect",
      "ops": [
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo K13 Turbo 5G",
-   "code": "cph2761",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -19320,20 +19353,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo F33 5G",
-   "code": "CPH2777",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo A52",
    "code": "OP4C7BL1",
    "tools": [
@@ -19363,20 +19382,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo F11",
-   "code": "PCAT10",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo A6 5G",
    "code": "CPH2785",
    "tools": [
@@ -19385,6 +19390,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo F11",
+   "code": "PCAT10",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Flash"
      ]
     }
    ]
@@ -19519,6 +19538,20 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo A33",
+   "code": "A33M",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo Find X2 中国版",
    "code": "OP4A77",
    "tools": [
@@ -19591,20 +19624,6 @@
   },
   {
    "brand": "Oppo",
-   "name": "Oppo A33",
-   "code": "A33M",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
    "name": "Oppo A52",
    "code": "OP4C77L1",
    "tools": [
@@ -19614,6 +19633,36 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo Reno15 Pro Max 5G",
+   "code": "CPH2811",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
+   "name": "Oppo A11x 2019 Premium Edition Dual SIM TD-LTE CN 128GB",
+   "code": "pchm00",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -19718,6 +19767,20 @@
   },
   {
    "brand": "Oppo",
+   "name": "Oppo A6t Pro 5G",
+   "code": "OP5F2BL1",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oppo",
    "name": "Oppo Find X2",
    "code": "OP4BA1L1",
    "tools": [
@@ -19740,20 +19803,6 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo Reno15 Pro Max 5G",
-   "code": "CPH2811",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -19818,20 +19867,6 @@
    "brand": "Oppo",
    "name": "Oppo Reno11 A",
    "code": "A401OP",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo A6t Pro 5G",
-   "code": "OP5F2BL1",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -19958,20 +19993,6 @@
    "brand": "Oppo",
    "name": "Oppo Reno 6 5G",
    "code": "oplus_mssi_64_cn_armv82",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oppo",
-   "name": "Oppo A11x 2019 Premium Edition Dual SIM TD-LTE CN 128GB",
-   "code": "pchm00",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -20414,6 +20435,22 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme Note 50",
+   "code": "rmx3834",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme C30s",
    "code": "RMX3690",
    "tools": [
@@ -20432,22 +20469,6 @@
    "brand": "Realme",
    "name": "Realme Narzo 50i Prime",
    "code": "rmx3506",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
-   "name": "Realme Note 50",
-   "code": "rmx3834",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -20717,21 +20738,6 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme 13 Pro+",
-   "code": "rmx3920",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
    "name": "Realme Narzo 50i",
    "code": "rmx3235",
    "tools": [
@@ -20741,6 +20747,21 @@
      "ops": [
       "FRP",
       "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
+   "name": "Realme 13 Pro+",
+   "code": "rmx3920",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
       "Flash"
      ]
     }
@@ -20858,6 +20879,22 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme 13 Pro",
+   "code": "RMX3990",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme C3",
    "code": "rmx2027",
    "tools": [
@@ -20881,22 +20918,6 @@
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
-   "name": "Realme 13 Pro",
-   "code": "RMX3990",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
       "Flash"
      ]
     }
@@ -21015,24 +21036,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme 9i",
-   "code": "RED8C1L1",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
-   "name": "Realme 11 Pro 5G",
-   "code": "RMX3771",
+   "name": "Realme Note 60",
+   "code": "rmx3933",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -21063,8 +21068,24 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme Note 60",
-   "code": "rmx3933",
+   "name": "Realme 9i",
+   "code": "RED8C1L1",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
+   "name": "Realme 11 Pro 5G",
+   "code": "RMX3771",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -21112,7 +21133,7 @@
   {
    "brand": "Realme",
    "name": "Realme C75x",
-   "code": "RMX5020",
+   "code": "rmx5020",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -21255,6 +21276,22 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme Note 60x",
+   "code": "RMX3938",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme GT 6",
    "code": "rmx3851",
    "tools": [
@@ -21303,22 +21340,6 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme Note 60x",
-   "code": "RMX3938",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
    "name": "Realme GT Neo5 SE 5G",
    "code": "rmx3700",
    "tools": [
@@ -21351,8 +21372,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme GT5",
-   "code": "RMX3820",
+   "name": "Realme C53",
+   "code": "rmx3760",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -21367,8 +21388,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme C53",
-   "code": "rmx3760",
+   "name": "Realme GT5",
+   "code": "RMX3820",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -21479,6 +21500,21 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme C85 Pro",
+   "code": "rmx5555",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme GT 5G",
    "code": "rmx2202",
    "tools": [
@@ -21495,15 +21531,16 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme C85 Pro",
-   "code": "rmx5555",
+   "name": "Realme C51",
+   "code": "rmx3830",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset"
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -21556,8 +21593,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme 6i",
-   "code": "rmx2030",
+   "name": "Realme C61",
+   "code": "rmx3930",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -21572,8 +21609,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme C51",
-   "code": "rmx3830",
+   "name": "Realme 6i",
+   "code": "rmx2030",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -21659,22 +21696,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
-   "name": "Realme C61",
-   "code": "rmx3930",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
      ]
     }
    ]
@@ -22013,6 +22034,21 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme C63",
+   "code": "RMX3939",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme X50 5G",
    "code": "rmx2021",
    "tools": [
@@ -22060,21 +22096,6 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme C63",
-   "code": "RMX3939",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
    "name": "Realme 7i",
    "code": "rmx2103",
    "tools": [
@@ -22107,8 +22128,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme X2 Pro",
-   "code": "rmx1931l1",
+   "name": "Realme P1 5G",
+   "code": "RMX3870",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -22123,8 +22144,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme P1 5G",
-   "code": "RMX3870",
+   "name": "Realme X2 Pro",
+   "code": "rmx1931l1",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -22155,8 +22176,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme Q2i 5G",
-   "code": "rmx2200",
+   "name": "Realme 14T 5G",
+   "code": "rmx5078",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -22171,8 +22192,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme 14T 5G",
-   "code": "rmx5078",
+   "name": "Realme Q2i 5G",
+   "code": "rmx2200",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -22250,6 +22271,22 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme GT Neo6 SE",
+   "code": "rmx3850",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme 9i 5G",
    "code": "rmx3612",
    "tools": [
@@ -22268,22 +22305,6 @@
    "brand": "Realme",
    "name": "Realme C25Y",
    "code": "rmx3265",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
-   "name": "Realme GT Neo6 SE",
-   "code": "rmx3850",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -22578,6 +22599,22 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme C17",
+   "code": "rmx2101",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme Note 50",
    "code": "RE5C9F",
    "tools": [
@@ -22657,22 +22694,6 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme C17",
-   "code": "rmx2101",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
    "name": "Realme GT 6t",
    "code": "RE606FL1",
    "tools": [
@@ -22704,8 +22725,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme Narzo 30 5G",
-   "code": "rmx3242",
+   "name": "Realme V50s",
+   "code": "OPLUS6781",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -22720,8 +22741,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme V50s",
-   "code": "OPLUS6781",
+   "name": "Realme Narzo 30 5G",
+   "code": "rmx3242",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -22968,12 +22989,44 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme Narzo 60 5G",
+   "code": "RMX3750",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme 12",
    "code": "rmx3992",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
+   "name": "Realme C15 (Qualcomm Edition)",
+   "code": "rmx2195",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Qualcomm EDL",
      "ops": [
       "FRP",
       "Reset",
@@ -23016,22 +23069,6 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme C15 (Qualcomm Edition)",
-   "code": "rmx2195",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Qualcomm EDL",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
    "name": "Realme C2",
    "code": "RMX1945",
    "tools": [
@@ -23039,22 +23076,6 @@
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
-   "name": "Realme Narzo 60 5G",
-   "code": "RMX3750",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
       "Flash"
      ]
     }
@@ -23108,20 +23129,6 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme Q3 5G",
-   "code": "RMX3161CN",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
    "name": "Realme GT 2",
    "code": "RMX3311",
    "tools": [
@@ -23131,6 +23138,20 @@
      "ops": [
       "FRP",
       "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
+   "name": "Realme Q3 5G",
+   "code": "RMX3161CN",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Flash"
      ]
     }
@@ -23762,6 +23783,21 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme C53",
+   "code": "rmx3762",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme Narzo 70 Pro 5G",
    "code": "RMX3868",
    "tools": [
@@ -23815,20 +23851,6 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
-   "name": "Realme C53",
-   "code": "rmx3762",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -23925,6 +23947,20 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme Q3 Pro Play",
+   "code": "rmx3142",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme Narzo 80 Pro 5G",
    "code": "RMX5033",
    "tools": [
@@ -23948,20 +23984,6 @@
      "ops": [
       "FRP",
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
-   "name": "Realme Q3 Pro Play",
-   "code": "rmx3142",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -24290,6 +24312,21 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme P4 Power 5G",
+   "code": "rmx5107",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme GT2 大师探索版",
    "code": "RMX3551",
    "tools": [
@@ -24319,21 +24356,6 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme P4 Power 5G",
-   "code": "rmx5107",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
    "name": "Realme X50 Pro",
    "code": "RMX2071",
    "tools": [
@@ -24342,6 +24364,21 @@
      "mode": "Auto-detect",
      "ops": [
       "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
+   "name": "Realme X2",
+   "code": "RMX1992",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
      ]
     }
    ]
@@ -24384,21 +24421,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
-   "name": "Realme X2",
-   "code": "RMX1992",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -24619,6 +24641,20 @@
   },
   {
    "brand": "Realme",
+   "name": "Realme 16 5G",
+   "code": "RMX5171",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Realme",
    "name": "Realme X50 5G",
    "code": "RMX2051",
    "tools": [
@@ -24703,8 +24739,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme 16 5G",
-   "code": "RMX5171",
+   "name": "Realme 15",
+   "code": "RMX5105",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -24717,8 +24753,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme 15",
-   "code": "RMX5105",
+   "name": "Realme 16T 5G",
+   "code": "RMX5268",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -24759,8 +24795,8 @@
   },
   {
    "brand": "Realme",
-   "name": "Realme 16T 5G",
-   "code": "RMX5268",
+   "name": "Realme 15x 5G",
+   "code": "RMX5250",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -24775,20 +24811,6 @@
    "brand": "Realme",
    "name": "Realme X3",
    "code": "RMX2083",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Realme",
-   "name": "Realme 15x 5G",
-   "code": "RMX5250",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -25182,8 +25204,8 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Note 10",
-   "code": "M2103K19C",
+   "name": "Redmi Note 11",
+   "code": "SPES",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -25198,8 +25220,8 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Note 11",
-   "code": "SPES",
+   "name": "Redmi Note 10",
+   "code": "M2103K19C",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -25945,22 +25967,6 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi 12c",
-   "code": "EARTH",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Redmi",
    "name": "Redmi Note 13 Pro",
    "code": "23117RA68G",
    "tools": [
@@ -26035,6 +26041,22 @@
   },
   {
    "brand": "Redmi",
+   "name": "Redmi 12c",
+   "code": "EARTH",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Redmi",
    "name": "Redmi 9T",
    "code": "M2010J19SG",
    "tools": [
@@ -26080,21 +26102,6 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Note 10S",
-   "code": "M2101K7BG",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Redmi",
    "name": "Redmi 9c",
    "code": "ANGELICA",
    "tools": [
@@ -26105,6 +26112,21 @@
       "FRP",
       "Reset",
       "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Redmi",
+   "name": "Redmi Note 10S",
+   "code": "M2101K7BG",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
      ]
     }
    ]
@@ -26252,6 +26274,22 @@
   },
   {
    "brand": "Redmi",
+   "name": "Redmi 11 Prime 5G",
+   "code": "LIGHT",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Redmi",
    "name": "Redmi M3",
    "code": "CITRUS",
    "tools": [
@@ -26268,21 +26306,6 @@
    "brand": "Redmi",
    "name": "Redmi 13C",
    "code": "23100RN82L",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Redmi",
-   "name": "Redmi 11 Prime 5G",
-   "code": "LIGHT",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -26349,6 +26372,22 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Redmi",
+   "name": "Redmi Note 14",
+   "code": "TANZANITE",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -26441,22 +26480,6 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Note 14",
-   "code": "TANZANITE",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Redmi",
    "name": "Redmi 13C 5G",
    "code": "23124RN87I",
    "tools": [
@@ -26504,8 +26527,8 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Pad SE 8.7 4G",
-   "code": "24076RP19G",
+   "name": "Redmi Note 12 Pro",
+   "code": "SWEET",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -26520,8 +26543,8 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Note 12 Pro",
-   "code": "SWEET",
+   "name": "Redmi Pad SE 8.7 4G",
+   "code": "24076RP19G",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -26674,21 +26697,6 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi 14C",
-   "code": "2409BRN2CY",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Redmi",
    "name": "Redmi 9c NFC",
    "code": "ANGELICAN",
    "tools": [
@@ -26697,6 +26705,21 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Redmi",
+   "name": "Redmi 14C",
+   "code": "2409BRN2CY",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset",
       "Flash"
      ]
@@ -26882,22 +26905,6 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Note 9t",
-   "code": "CANNONG",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Redmi",
    "name": "Redmi 13x",
    "code": "24049RN28L",
    "tools": [
@@ -26920,6 +26927,22 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Redmi",
+   "name": "Redmi Note 9t",
+   "code": "CANNONG",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -27071,8 +27094,8 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Note 9",
-   "code": "MERLINNFC",
+   "name": "Redmi K30s Ultra",
+   "code": "APOLLO",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -27087,8 +27110,8 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi K30s Ultra",
-   "code": "APOLLO",
+   "name": "Redmi Note 9",
+   "code": "MERLINNFC",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -27162,22 +27185,6 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi 13c",
-   "code": "GALE",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Redmi",
    "name": "Redmi 11 Prime",
    "code": "22071219AI",
    "tools": [
@@ -27224,6 +27231,36 @@
   },
   {
    "brand": "Redmi",
+   "name": "Redmi A3 Pro",
+   "code": "POND",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Redmi",
+   "name": "Redmi K40",
+   "code": "ALIOTH",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Redmi",
    "name": "Redmi Note 15r Pro",
    "code": "BERYL",
    "tools": [
@@ -27239,13 +27276,14 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi A3 Pro",
-   "code": "POND",
+   "name": "Redmi Pad SE 8.7",
+   "code": "FLARE",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
+      "FRP",
       "Reset",
       "Flash"
      ]
@@ -27284,14 +27322,13 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Pad SE 8.7",
-   "code": "FLARE",
+   "name": "Redmi 7a",
+   "code": "PINE",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "FRP",
       "Reset",
       "Flash"
      ]
@@ -27314,29 +27351,15 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi 7a",
-   "code": "PINE",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Redmi",
-   "name": "Redmi K40",
-   "code": "ALIOTH",
+   "name": "Redmi 13c",
+   "code": "GALE",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset",
       "Flash"
      ]
     }
@@ -27358,8 +27381,8 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Note 15",
-   "code": "SPINEL",
+   "name": "Redmi 9",
+   "code": "CATTAIL",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -27374,8 +27397,8 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi 9",
-   "code": "CATTAIL",
+   "name": "Redmi Note 15",
+   "code": "SPINEL",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -27718,20 +27741,6 @@
   },
   {
    "brand": "Redmi",
-   "name": "Redmi Mi 10t Lite",
-   "code": "GAUGUIN",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Redmi",
    "name": "Redmi Pad 2",
    "code": "TAIKO",
    "tools": [
@@ -27740,6 +27749,20 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Redmi",
+   "name": "Redmi Mi 10t Lite",
+   "code": "GAUGUIN",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Flash"
      ]
     }
    ]
@@ -28277,20 +28300,6 @@
   },
   {
    "brand": "Poco",
-   "name": "Poco M5",
-   "code": "22071219CG",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Poco",
    "name": "Poco C31",
    "code": "ANGELICAIN",
    "tools": [
@@ -28301,6 +28310,20 @@
       "FRP",
       "Reset",
       "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Poco",
+   "name": "Poco M5",
+   "code": "22071219CG",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
      ]
     }
    ]
@@ -28392,20 +28415,6 @@
   },
   {
    "brand": "Poco",
-   "name": "Poco C61",
-   "code": "BLUE",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Poco",
    "name": "Poco M2",
    "code": "SHIVA",
    "tools": [
@@ -28415,6 +28424,20 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Poco",
+   "name": "Poco C61",
+   "code": "BLUE",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Flash"
      ]
     }
    ]
@@ -28846,8 +28869,8 @@
   },
   {
    "brand": "Motorola",
-   "name": "Motorola Moto E32s",
-   "code": "MOTO E32(S)",
+   "name": "Motorola Moto G 5G (2025)",
+   "code": "kansas",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -28862,8 +28885,8 @@
   },
   {
    "brand": "Motorola",
-   "name": "Motorola Moto G 5G (2025)",
-   "code": "kansas",
+   "name": "Motorola Moto E32s",
+   "code": "MOTO E32(S)",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -29179,8 +29202,8 @@
   },
   {
    "brand": "Motorola",
-   "name": "Motorola Lenovo K12",
-   "code": "LENOVO K12",
+   "name": "Motorola Moto G15",
+   "code": "LAMU",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -29195,8 +29218,8 @@
   },
   {
    "brand": "Motorola",
-   "name": "Motorola Moto G15",
-   "code": "LAMU",
+   "name": "Motorola Lenovo K12",
+   "code": "LENOVO K12",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -29588,6 +29611,21 @@
   },
   {
    "brand": "Motorola",
+   "name": "Motorola Moto G Stylus 2022",
+   "code": "MOTO G STYLUS (2022)",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
    "name": "Motorola Moto G Power 2021",
    "code": "borneo",
    "tools": [
@@ -29610,21 +29648,6 @@
      "mode": "Auto-detect",
      "ops": [
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Motorola",
-   "name": "Motorola Moto G Stylus 2022",
-   "code": "MOTO G STYLUS (2022)",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -29676,13 +29699,15 @@
   },
   {
    "brand": "Motorola",
-   "name": "Motorola Moto G53 5G",
-   "code": "penang",
+   "name": "Motorola Moto Edge 60",
+   "code": "scout",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
+      "FRP",
+      "Reset",
       "Flash"
      ]
     }
@@ -29698,22 +29723,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Motorola",
-   "name": "Motorola Moto Edge 60",
-   "code": "scout",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
       "Flash"
      ]
     }
@@ -29765,6 +29774,20 @@
    "brand": "Motorola",
    "name": "Motorola Moto G7 Play Dual",
    "code": "channel",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
+   "name": "Motorola Moto G53 5G",
+   "code": "penang",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -30150,6 +30173,20 @@
   },
   {
    "brand": "Motorola",
+   "name": "Motorola Moto E4",
+   "code": "perry",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
    "name": "Motorola Moto Z3 Play",
    "code": "beckham",
    "tools": [
@@ -30374,6 +30411,20 @@
   },
   {
    "brand": "Motorola",
+   "name": "Motorola Moto G31 2021",
+   "code": "XT2173-3",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Motorola",
    "name": "Motorola K11 Power",
    "code": "LENOVO K11 POWER",
    "tools": [
@@ -30404,20 +30455,6 @@
    "brand": "Motorola",
    "name": "Motorola Edge 30 Fusion",
    "code": "tundra",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Motorola",
-   "name": "Motorola Moto G31 2021",
-   "code": "XT2173-3",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -30922,20 +30959,6 @@
   },
   {
    "brand": "Motorola",
-   "name": "Motorola ThinkPhone 5G 2023",
-   "code": "bronco",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Motorola",
    "name": "Motorola Moto G52j 5G",
    "code": "cypfr",
    "tools": [
@@ -31328,20 +31351,6 @@
   },
   {
    "brand": "Motorola",
-   "name": "Motorola Moto E4",
-   "code": "perry",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Motorola",
    "name": "Motorola Moto G6 Plus",
    "code": "evert",
    "tools": [
@@ -31631,7 +31640,7 @@
   {
    "brand": "Tecno",
    "name": "Tecno Spark 8C",
-   "code": "kg5j",
+   "code": "KG5J",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -31647,7 +31656,7 @@
   {
    "brand": "Tecno",
    "name": "Tecno Spark 20 Pro",
-   "code": "kj6",
+   "code": "KJ6",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -31951,7 +31960,7 @@
   {
    "brand": "Tecno",
    "name": "Tecno Spark 40 Pro",
-   "code": "km6",
+   "code": "KM6",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -32222,8 +32231,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Pop 5",
-   "code": "bd2p",
+   "name": "Tecno Spark Go 2",
+   "code": "km4",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -32238,8 +32247,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Spark Go 2",
-   "code": "km4",
+   "name": "Tecno Pop 5",
+   "code": "bd2p",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -32399,7 +32408,7 @@
   {
    "brand": "Tecno",
    "name": "Tecno Pova Neo",
-   "code": "le6",
+   "code": "LE6",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -32543,7 +32552,7 @@
   {
    "brand": "Tecno",
    "name": "Tecno Camon 17",
-   "code": "cg6j",
+   "code": "CG6J",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -32606,6 +32615,22 @@
   },
   {
    "brand": "Tecno",
+   "name": "Tecno Pop 10 Pro",
+   "code": "KM4K",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tecno",
    "name": "Tecno Camon 15",
    "code": "cd7",
    "tools": [
@@ -32624,22 +32649,6 @@
    "brand": "Tecno",
    "name": "Tecno Camon 12",
    "code": "CC7",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Tecno",
-   "name": "Tecno Pop 10 Pro",
-   "code": "KM4K",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -32734,8 +32743,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Spark Go 2024",
-   "code": "bg6m",
+   "name": "Tecno SPARK 30C",
+   "code": "KL5N",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -32766,24 +32775,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno SPARK 30C",
-   "code": "KL5N",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Tecno",
-   "name": "Tecno Pova 7 Neo",
-   "code": "lj6",
+   "name": "Tecno Spark Go 2024",
+   "code": "bg6m",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -32800,6 +32793,22 @@
    "brand": "Tecno",
    "name": "Tecno Camon 19",
    "code": "CI6",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tecno",
+   "name": "Tecno Pova 7 Neo",
+   "code": "lj6",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -32909,8 +32918,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno SPARK Go 2024",
-   "code": "bg6s",
+   "name": "Tecno Spark 20",
+   "code": "KJ5N",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -32925,8 +32934,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Spark 20",
-   "code": "KJ5N",
+   "name": "Tecno SPARK Go 2024",
+   "code": "bg6s",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -33309,8 +33318,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Spark 4",
-   "code": "KC2J",
+   "name": "Tecno Pova Neo 2",
+   "code": "LG6N",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -33325,8 +33334,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Pova Neo 2",
-   "code": "LG6N",
+   "name": "Tecno Spark 4",
+   "code": "KC2J",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -33374,7 +33383,7 @@
   {
    "brand": "Tecno",
    "name": "Tecno Spark 8P",
-   "code": "kg7",
+   "code": "KG7",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -33517,8 +33526,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno POVA NEO 3",
-   "code": "LH6N",
+   "name": "Tecno Spark 7",
+   "code": "kf6k",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -33549,8 +33558,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Spark 7",
-   "code": "kf6k",
+   "name": "Tecno POVA NEO 3",
+   "code": "LH6N",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -33566,7 +33575,7 @@
   {
    "brand": "Tecno",
    "name": "Tecno Camon 16 Premier",
-   "code": "ce9",
+   "code": "CE9",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -33611,8 +33620,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno R8+",
-   "code": "RC6",
+   "name": "Tecno Megapad 10",
+   "code": "t1001",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -33627,8 +33636,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Megapad 10",
-   "code": "t1001",
+   "name": "Tecno R8+",
+   "code": "RC6",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -34129,6 +34138,21 @@
   },
   {
    "brand": "Tecno",
+   "name": "Tecno Spark 7",
+   "code": "KF6M",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tecno",
    "name": "Tecno Phantom X2 5G",
    "code": "AD8",
    "tools": [
@@ -34155,21 +34179,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Tecno",
-   "name": "Tecno Spark 7",
-   "code": "KF6M",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -34677,8 +34686,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Pop 4 LTE",
-   "code": "bc1s",
+   "name": "Tecno Camon 16",
+   "code": "CE7",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -34693,8 +34702,8 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Camon 16",
-   "code": "CE7",
+   "name": "Tecno Pop 4 LTE",
+   "code": "bc1s",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -34726,21 +34735,6 @@
    "brand": "Tecno",
    "name": "Tecno N11/Pop 2s",
    "code": "RA8",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Tecno",
-   "name": "Tecno Megapad SE",
-   "code": "t1102",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -35128,6 +35122,20 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tecno",
+   "name": "Tecno Megapad SE",
+   "code": "t1102",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
      ]
     }
    ]
@@ -35566,20 +35574,6 @@
   },
   {
    "brand": "Tecno",
-   "name": "Tecno Pop 2X",
-   "code": "su375",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Tecno",
    "name": "Tecno Pop 2X Air",
    "code": "su335",
    "tools": [
@@ -35589,6 +35583,20 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tecno",
+   "name": "Tecno Pop 2X",
+   "code": "su375",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
      ]
     }
    ]
@@ -35643,8 +35651,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot 50 Pro+",
-   "code": "x6880",
+   "name": "Infinix Hot 30i",
+   "code": "x669",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -35659,8 +35667,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot 30i",
-   "code": "x669",
+   "name": "Infinix Hot 50 Pro+",
+   "code": "x6880",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -36475,6 +36483,20 @@
   },
   {
    "brand": "Infinix",
+   "name": "Infinix Hot 60i",
+   "code": "x6728b",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Infinix",
    "name": "Infinix Smart 4C",
    "code": "x653c",
    "tools": [
@@ -36484,20 +36506,6 @@
      "ops": [
       "FRP",
       "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Infinix",
-   "name": "Infinix Hot 60i",
-   "code": "x6728b",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
       "Flash"
      ]
     }
@@ -36713,6 +36721,22 @@
   },
   {
    "brand": "Infinix",
+   "name": "Infinix Hot 50i",
+   "code": "X6531B",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Infinix",
    "name": "Infinix Note 7 Lite",
    "code": "x656",
    "tools": [
@@ -36745,22 +36769,6 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot 50i",
-   "code": "X6531B",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Infinix",
    "name": "Infinix Smart 6 Plus",
    "code": "X6823C",
    "tools": [
@@ -36778,7 +36786,7 @@
   {
    "brand": "Infinix",
    "name": "Infinix Hot 12i",
-   "code": "x665",
+   "code": "X665",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -36904,8 +36912,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot 8",
-   "code": "x650d",
+   "name": "Infinix Note 40 5G",
+   "code": "X6852",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -36920,8 +36928,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Note 40 5G",
-   "code": "X6852",
+   "name": "Infinix Hot 8",
+   "code": "x650d",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -36983,8 +36991,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot 12",
-   "code": "x6817b",
+   "name": "Infinix Hot 20 Play",
+   "code": "X6825",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -36999,8 +37007,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot 20 Play",
-   "code": "X6825",
+   "name": "Infinix Hot 12",
+   "code": "x6817b",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -37095,7 +37103,7 @@
   {
    "brand": "Infinix",
    "name": "Infinix Note 7",
-   "code": "x690",
+   "code": "X690",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -37270,8 +37278,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot 20",
-   "code": "X6826",
+   "name": "Infinix Hot 11",
+   "code": "x662b",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -37286,8 +37294,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot 11",
-   "code": "x662b",
+   "name": "Infinix Hot 20",
+   "code": "X6826",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -37351,23 +37359,7 @@
   {
    "brand": "Infinix",
    "name": "Infinix S4",
-   "code": "x626",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Infinix",
-   "name": "Infinix Smart 6 Plus",
-   "code": "X6511G",
+   "code": "X626",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -37391,6 +37383,22 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Infinix",
+   "name": "Infinix Smart 6 Plus",
+   "code": "X6511G",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -37508,6 +37516,21 @@
   },
   {
    "brand": "Infinix",
+   "name": "Infinix Note 60 Pro",
+   "code": "x6878",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Infinix",
    "name": "Infinix Zero 5",
    "code": "X603",
    "tools": [
@@ -37518,21 +37541,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Infinix",
-   "name": "Infinix Note 60 Pro",
-   "code": "x6878",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -37711,8 +37719,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot 20 5G",
-   "code": "x666",
+   "name": "Infinix HOT 20 5G",
+   "code": "X666",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -37807,8 +37815,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Zero 5G",
-   "code": "X6815",
+   "name": "Infinix Hot 20S",
+   "code": "x6827",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -37823,8 +37831,8 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot 20S",
-   "code": "x6827",
+   "name": "Infinix Zero 5G",
+   "code": "X6815",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -37997,6 +38005,22 @@
    "brand": "Infinix",
    "name": "Infinix Hot 20",
    "code": "X6826C",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Infinix",
+   "name": "Infinix Hot S3X",
+   "code": "X622",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -38289,22 +38313,6 @@
   },
   {
    "brand": "Infinix",
-   "name": "Infinix Hot S3X",
-   "code": "X622",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Infinix",
    "name": "Infinix Hot 10i",
    "code": "X659",
    "tools": [
@@ -38419,6 +38427,21 @@
   },
   {
    "brand": "Infinix",
+   "name": "Infinix Smart 20e",
+   "code": "X6843",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Infinix",
    "name": "Infinix ZERO 5G 2023",
    "code": "X6815C",
    "tools": [
@@ -38525,6 +38548,54 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Itel",
+   "name": "ITEL A50",
+   "code": "A667L",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Itel",
+   "name": "ITEL A90s",
+   "code": "A6610L",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Itel",
+   "name": "ITEL A60s",
+   "code": "A662LM",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -38677,6 +38748,22 @@
    "brand": "Itel",
    "name": "ITEL V51 LTE",
    "code": "L5007S",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Itel",
+   "name": "ITEL A49(A58 Pro 4G)",
+   "code": "A661L",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -38915,8 +39002,8 @@
   },
   {
    "brand": "Itel",
-   "name": "ITEL S16",
-   "code": "W6502",
+   "name": "ITEL S23+",
+   "code": "S681LN",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -38931,8 +39018,8 @@
   },
   {
    "brand": "Itel",
-   "name": "ITEL S23+",
-   "code": "S681LN",
+   "name": "ITEL S16",
+   "code": "W6502",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -39155,8 +39242,8 @@
   },
   {
    "brand": "Itel",
-   "name": "ITEL Vision 2S",
-   "code": "P651L",
+   "name": "ITEL City 100",
+   "code": "C671L",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -39171,8 +39258,8 @@
   },
   {
    "brand": "Itel",
-   "name": "ITEL City 100",
-   "code": "C671L",
+   "name": "ITEL Vision 2S",
+   "code": "P651L",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -39457,6 +39544,21 @@
   },
   {
    "brand": "Itel",
+   "name": "ITEL S25 Ultra",
+   "code": "S686LN",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Itel",
    "name": "ITEL RS4",
    "code": "S666LN",
    "tools": [
@@ -39473,39 +39575,8 @@
   },
   {
    "brand": "Itel",
-   "name": "ITEL S25 Ultra",
-   "code": "S686LN",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Itel",
    "name": "ITEL A35",
    "code": "W5002",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Itel",
-   "name": "ITEL S23",
-   "code": "S665LN",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -39529,6 +39600,22 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Itel",
+   "name": "ITEL S23",
+   "code": "S665LN",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -39597,15 +39684,16 @@
   },
   {
    "brand": "Itel",
-   "name": "ITEL A90",
-   "code": "A6610L",
+   "name": "ITEL Power 70",
+   "code": "P673L",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset"
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -39629,22 +39717,6 @@
    "brand": "Itel",
    "name": "ITEL A200",
    "code": "A675L",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Itel",
-   "name": "ITEL Power 70",
-   "code": "P673L",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -39992,22 +40064,6 @@
   },
   {
    "brand": "Itel",
-   "name": "ITEL A50",
-   "code": "A667L",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Itel",
    "name": "ITEL A90s",
    "code": "A673L",
    "tools": [
@@ -40039,6 +40095,21 @@
   },
   {
    "brand": "Itel",
+   "name": "ITEL P65C",
+   "code": "P666L",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Itel",
    "name": "ITEL A33 Plus",
    "code": "A509WP",
    "tools": [
@@ -40055,37 +40126,6 @@
   },
   {
    "brand": "Itel",
-   "name": "ITEL A60s",
-   "code": "A662LM",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Itel",
-   "name": "ITEL P65C",
-   "code": "P666L",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Itel",
    "name": "ITEL PrimeTab 1",
    "code": "W7002",
    "tools": [
@@ -40095,6 +40135,22 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Itel",
+   "name": "ITEL S25",
+   "code": "S685LN",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -40117,22 +40173,6 @@
    "brand": "Itel",
    "name": "ITEL S15",
    "code": "W6002E",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Itel",
-   "name": "ITEL S25",
-   "code": "S685LN",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -40582,22 +40622,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Itel",
-   "name": "ITEL A49",
-   "code": "A661L",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
      ]
     }
    ]
@@ -41232,6 +41256,22 @@
   },
   {
    "brand": "Oneplus",
+   "name": "OnePlus 6T",
+   "code": "A6013",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oneplus",
    "name": "OnePlus 5t",
    "code": "5T",
    "tools": [
@@ -41423,22 +41463,6 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus 7T",
-   "code": "HD1901",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oneplus",
    "name": "OnePlus 7 Pro",
    "code": "7PRO",
    "tools": [
@@ -41455,8 +41479,8 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus 13",
-   "code": "cph2653",
+   "name": "OnePlus 7T",
+   "code": "HD1901",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -41473,6 +41497,22 @@
    "brand": "Oneplus",
    "name": "OnePlus Ace 3 Pro 5G Top Edition Dual SIM TD-LTE CN 1TB",
    "code": "pjx110",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oneplus",
+   "name": "OnePlus 13",
+   "code": "cph2653",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -41535,6 +41575,22 @@
   },
   {
    "brand": "Oneplus",
+   "name": "OnePlus 9r",
+   "code": "9R",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oneplus",
    "name": "OnePlus 5",
    "code": "5",
    "tools": [
@@ -41553,22 +41609,6 @@
    "brand": "Oneplus",
    "name": "OnePlus Ace 2 Pro 5G Genshin Impact Limited Edition Dual SIM TD-LTE CN 512GB",
    "code": "pja110",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oneplus",
-   "name": "OnePlus 9r",
-   "code": "9R",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -41884,8 +41924,8 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus Nord N200 5G",
-   "code": "DE2117",
+   "name": "OnePlus 12 5G Premium Edition Dual SIM TD-LTE CN 1TB",
+   "code": "pjd110",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -41900,8 +41940,8 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus 12 5G Premium Edition Dual SIM TD-LTE CN 1TB",
-   "code": "pjd110",
+   "name": "OnePlus Nord N200 5G",
+   "code": "DE2117",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -42313,22 +42353,6 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus 6T",
-   "code": "A6013",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oneplus",
    "name": "OnePlus 8t",
    "code": "8T",
    "tools": [
@@ -42408,8 +42432,8 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus Nord CE3 5G",
-   "code": "CPH2569",
+   "name": "OnePlus 7t Pro",
+   "code": "7TPRO",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -42424,8 +42448,8 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus 7t Pro",
-   "code": "7TPRO",
+   "name": "OnePlus Nord CE3 5G",
+   "code": "CPH2569",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -43178,21 +43202,6 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus 10 Pro",
-   "code": "NE2210",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oneplus",
    "name": "OnePlus 7t",
    "code": "7TTMO",
    "tools": [
@@ -43202,6 +43211,21 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oneplus",
+   "name": "OnePlus 10 Pro",
+   "code": "NE2210",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
      ]
     }
    ]
@@ -43285,8 +43309,8 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus Open 5G 2023 Premium Edition Global TD-LTE 512GB",
-   "code": "cph2551",
+   "name": "OnePlus 9 5G",
+   "code": "9",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -43301,8 +43325,8 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus 9 5G",
-   "code": "9",
+   "name": "OnePlus Open 5G 2023 Premium Edition Global TD-LTE 512GB",
+   "code": "cph2551",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -43348,8 +43372,8 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus 8 5G",
-   "code": "8TMO",
+   "name": "OnePlus 9 Pro 5G",
+   "code": "9PRO",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -43364,8 +43388,8 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus 9 Pro 5G",
-   "code": "9PRO",
+   "name": "OnePlus 8 5G",
+   "code": "8TMO",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -43709,20 +43733,6 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus One",
-   "code": "A0001",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oneplus",
    "name": "OnePlus 9 Pro 5G",
    "code": "9PROTMO",
    "tools": [
@@ -43731,6 +43741,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oneplus",
+   "name": "OnePlus One",
+   "code": "A0001",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
      ]
     }
    ]
@@ -43825,20 +43849,6 @@
   },
   {
    "brand": "Oneplus",
-   "name": "OnePlus 7 Pro",
-   "code": "op7pronrspr",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Oneplus",
    "name": "OnePlus 9rt 5G",
    "code": "OP5154L1",
    "tools": [
@@ -43847,6 +43857,20 @@
      "mode": "Auto-detect",
      "ops": [
       "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oneplus",
+   "name": "OnePlus 7 Pro",
+   "code": "op7pronrspr",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
      ]
     }
    ]
@@ -43931,6 +43955,22 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Oneplus",
+   "name": "OnePlus 8T",
+   "code": "oneplus8tmo",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
      ]
     }
    ]
@@ -44106,7 +44146,8 @@
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "FRP"
+      "FRP",
+      "Reset"
      ]
     }
    ]
@@ -44455,22 +44496,6 @@
    ]
   },
   {
-   "brand": "Oneplus",
-   "name": "OnePlus 8T",
-   "code": "oneplus8tmo",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
    "brand": "Honor",
    "name": "Honor Magic5 Lite",
    "code": "RMO-NX3",
@@ -44679,20 +44704,6 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor 4x",
-   "code": "CHE2-TL00M",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Honor",
    "name": "Honor Pad X7",
    "code": "JMS-W09",
    "tools": [
@@ -44702,6 +44713,20 @@
      "ops": [
       "FRP",
       "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Honor",
+   "name": "Honor 4x",
+   "code": "CHE2-TL00M",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Flash"
      ]
     }
@@ -44841,21 +44866,6 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor 9 Lite",
-   "code": "LLD-L21",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Honor",
    "name": "Honor X6",
    "code": "VNE-LX3",
    "tools": [
@@ -44864,6 +44874,21 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Honor",
+   "name": "Honor 9 Lite",
+   "code": "LLD-L21",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset",
       "Flash"
      ]
@@ -44961,6 +44986,22 @@
   },
   {
    "brand": "Honor",
+   "name": "Honor Y5 Lite",
+   "code": "DRA-LX5",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Honor",
    "name": "Honor Play9a",
    "code": "GFY-LX3",
    "tools": [
@@ -45048,8 +45089,8 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor 7S",
-   "code": "DUA-LX3",
+   "name": "Honor X5 Plus",
+   "code": "WOD-LX3",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -45063,8 +45104,8 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor X5 Plus",
-   "code": "WOD-LX3",
+   "name": "Honor 7S",
+   "code": "DUA-LX3",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -45124,20 +45165,6 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor 4c",
-   "code": "CHM-TL00H",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Honor",
    "name": "Honor Y6s 2019",
    "code": "JAT-LX1",
    "tools": [
@@ -45147,6 +45174,20 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Honor",
+   "name": "Honor 4c",
+   "code": "CHM-TL00H",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Flash"
      ]
     }
    ]
@@ -45175,22 +45216,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Honor",
-   "name": "Honor Y5 Lite",
-   "code": "DRA-LX5",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
      ]
     }
    ]
@@ -45254,14 +45279,15 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor 6",
-   "code": "MYA-AL10",
+   "name": "Honor X5 Plus",
+   "code": "mel-lx2",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "FRP"
+      "FRP",
+      "Reset"
      ]
     }
    ]
@@ -45283,23 +45309,22 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor X7a",
-   "code": "RKY-LX3",
+   "name": "Honor 6",
+   "code": "MYA-AL10",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "FRP",
-      "Reset"
+      "FRP"
      ]
     }
    ]
   },
   {
    "brand": "Honor",
-   "name": "Honor X5 Plus",
-   "code": "mel-lx2",
+   "name": "Honor X7a",
+   "code": "RKY-LX3",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -45671,6 +45696,21 @@
   },
   {
    "brand": "Honor",
+   "name": "Honor Play20a",
+   "code": "HNMLD-M",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Honor",
    "name": "Honor 9x Lite",
    "code": "JSN-L21",
    "tools": [
@@ -45693,21 +45733,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Honor",
-   "name": "Honor Play20a",
-   "code": "HNMLD-M",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -45785,21 +45810,6 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor X6b Plus",
-   "code": "JDY-LX3",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Honor",
    "name": "Honor 4a",
    "code": "HNSCL-Q",
    "tools": [
@@ -45808,6 +45818,20 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Honor",
+   "name": "Honor X6a",
+   "code": "WDY-LX1",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
      ]
     }
    ]
@@ -45837,20 +45861,6 @@
      "ops": [
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Honor",
-   "name": "Honor X6a",
-   "code": "WDY-LX1",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -45914,8 +45924,38 @@
   },
   {
    "brand": "Honor",
+   "name": "Honor X6b Plus",
+   "code": "JDY-LX3",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Honor",
    "name": "Honor X6b 4G",
    "code": "JDY-LX2",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Honor",
+   "name": "Honor Y6 2019",
+   "code": "MRD-LX3",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -45936,21 +45976,6 @@
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Honor",
-   "name": "Honor Y6 2019",
-   "code": "MRD-LX3",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
       "Reset"
      ]
     }
@@ -46002,8 +46027,8 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor 60 SE 5G",
-   "code": "GIA-AN00",
+   "name": "Honor X6c",
+   "code": "NIC-LX1",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -46016,8 +46041,8 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor X6c",
-   "code": "NIC-LX1",
+   "name": "Honor 60 SE 5G",
+   "code": "GIA-AN00",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -46059,6 +46084,20 @@
   {
    "brand": "Honor",
    "name": "Honor 6x",
+   "code": "BLN-L22",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Honor",
+   "name": "Honor 6x",
    "code": "BLN-L24",
    "tools": [
     {
@@ -46087,14 +46126,14 @@
   },
   {
    "brand": "Honor",
-   "name": "Honor 6x",
-   "code": "BLN-L22",
+   "name": "Honor Pad X8",
+   "code": "AGM3-AL09HN",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "Reset"
+      "FRP"
      ]
     }
    ]
@@ -46109,20 +46148,6 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Honor",
-   "name": "Honor Pad X8",
-   "code": "AGM3-AL09HN",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -46690,20 +46715,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei Nova 2i  / Mate 10 Lite",
-   "code": "RNE-L21",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei Y6",
    "code": "mrd-lx1",
    "tools": [
@@ -46712,6 +46723,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei Nova 2i  / Mate 10 Lite",
+   "code": "RNE-L21",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset"
      ]
     }
@@ -46777,6 +46802,21 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei Y6p (2020)",
+   "code": "MED-LX9N",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei Nova 11",
    "code": "foa-lx9",
    "tools": [
@@ -46792,15 +46832,14 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei Y6p (2020)",
-   "code": "MED-LX9N",
+   "name": "Huawei MatePad 10.4 SE",
+   "code": "ags5-l09",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "FRP",
-      "Reset"
+      "FRP"
      ]
     }
    ]
@@ -47009,6 +47048,20 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei Ascend Mate 7",
+   "code": "MT7-TL10",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei Nova 2 WiMAX",
    "code": "PIC-LX9",
    "tools": [
@@ -47025,20 +47078,6 @@
    "brand": "Huawei",
    "name": "Huawei P10 Lite",
    "code": "WAS-LX1",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei Ascend Mate 7",
-   "code": "MT7-TL10",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -47166,6 +47205,20 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei Ascend Mate 7",
+   "code": "MT7-CL00",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei Honor 4a",
    "code": "HWSCL-Q",
    "tools": [
@@ -47176,20 +47229,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei Ascend Mate 7",
-   "code": "MT7-CL00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
      ]
     }
    ]
@@ -47296,6 +47335,21 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei Nova 9",
+   "code": "nam-al00",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei Mate 9",
    "code": "MHA-AL00",
    "tools": [
@@ -47318,20 +47372,6 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei Nova 9",
-   "code": "nam-al00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -47366,21 +47406,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei P9 lite mini",
-   "code": "SLA-L22",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei Honor 8S",
    "code": "ksa-lx9",
    "tools": [
@@ -47390,6 +47415,21 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei P9 lite mini",
+   "code": "SLA-L22",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
      ]
     }
    ]
@@ -47441,20 +47481,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei P Smart Dual SIM",
-   "code": "FIG-LA1",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei Nova Y90",
    "code": "ctr-lx1",
    "tools": [
@@ -47463,6 +47489,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei P Smart Dual SIM",
+   "code": "FIG-LA1",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
      ]
     }
    ]
@@ -47659,20 +47699,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei Nova 2 Plus",
-   "code": "BAC-L22",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei Nova Y91",
    "code": "stg-lx1",
    "tools": [
@@ -47681,6 +47707,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei Nova 2 Plus",
+   "code": "BAC-L22",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
      ]
     }
    ]
@@ -47772,8 +47812,8 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei P10 Lite",
-   "code": "WAS-LX2",
+   "name": "Huawei Y9 2018 Dual SIM",
+   "code": "FLA-LX2",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -47786,8 +47826,8 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei Y9 2018 Dual SIM",
-   "code": "FLA-LX2",
+   "name": "Huawei P10 Lite",
+   "code": "WAS-LX2",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -47866,8 +47906,7 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset",
-      "Flash"
+      "Reset"
      ]
     }
    ]
@@ -48087,20 +48126,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei Y7p",
-   "code": "ART-L29",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei P20 Pro Global Dual SIM",
    "code": "CLT-L29",
    "tools": [
@@ -48109,6 +48134,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei Y7p",
+   "code": "ART-L29",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset"
      ]
     }
@@ -48232,6 +48271,20 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei Nova Lite For Y!Mobile",
+   "code": "608HW",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei P20 Global",
    "code": "EML-L09",
    "tools": [
@@ -48240,20 +48293,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei Nova Lite For Y!Mobile",
-   "code": "608HW",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
       "Reset"
      ]
     }
@@ -48578,6 +48617,20 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei Mate 20 Pro",
+   "code": "LYA-L09",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei P10 Lite",
    "code": "WAS-L03T",
    "tools": [
@@ -48644,20 +48697,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei Mate 20 Pro",
-   "code": "LYA-L09",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
       "Reset"
      ]
     }
@@ -48737,6 +48776,20 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei P8 Lite 2017",
+   "code": "PRA-LX3",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei ECO",
    "code": "LUA-L03",
    "tools": [
@@ -48745,20 +48798,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei P8 Lite 2017",
-   "code": "PRA-LX3",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
       "Reset"
      ]
     }
@@ -49184,20 +49223,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei Y300",
-   "code": "HWY300-0100",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei Mate 9",
    "code": "MHA-L29",
    "tools": [
@@ -49206,6 +49231,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei Y300",
+   "code": "HWY300-0100",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset"
      ]
     }
@@ -49502,6 +49541,20 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei Mate 7",
+   "code": "JAZZ",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei Ascend Mate 7",
    "code": "MT7-L09",
    "tools": [
@@ -49576,20 +49629,6 @@
    "brand": "Huawei",
    "name": "Huawei G7-L01",
    "code": "HWG7-L01",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei Mate 7",
-   "code": "JAZZ",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -49687,6 +49726,21 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei Y6",
+   "code": "SCL-L21",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei P30 Lite",
    "code": "MAR-LX2",
    "tools": [
@@ -49703,6 +49757,20 @@
    "brand": "Huawei",
    "name": "Huawei Mate 20",
    "code": "HMA-L29",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei Ascend Mate 7",
+   "code": "MT7-UL00",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -49744,20 +49812,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei Ascend Mate 7",
-   "code": "MT7-UL00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei Y560-L03",
    "code": "HWY560-L",
    "tools": [
@@ -49779,21 +49833,6 @@
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei Y6",
-   "code": "SCL-L21",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
       "Reset"
      ]
     }
@@ -49910,6 +49949,21 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei Nova Plus",
+   "code": "MLA-L11",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
      ]
     }
    ]
@@ -50062,21 +50116,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei Nova Plus",
-   "code": "MLA-L11",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei Mt2-L03",
    "code": "HWMT2L03",
    "tools": [
@@ -50208,6 +50247,21 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei G8 / GGX8 / G7 PLUS",
+   "code": "RIO-L01",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei Enjoy 6 DUAL SIM TD-LTE",
    "code": "NCE-AL00",
    "tools": [
@@ -50246,21 +50300,6 @@
      "ops": [
       "FRP",
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei G8 / GGX8 / G7 PLUS",
-   "code": "RIO-L01",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Flash"
      ]
     }
    ]
@@ -50482,6 +50521,21 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei P20 Pro Dual SIM",
+   "code": "CLT-AL00",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei P30",
    "code": "ELE-AL00",
    "tools": [
@@ -50561,21 +50615,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei P20 Pro Dual SIM",
-   "code": "CLT-AL00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -50975,6 +51014,36 @@
   },
   {
    "brand": "Huawei",
+   "name": "Huawei Matepad T",
+   "code": "KOB2-L03",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei Y3 2017",
+   "code": "CRO-L22",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Screen Lock"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
    "name": "Huawei Honor 8 Youth Edition",
    "code": "PRA-AL00X",
    "tools": [
@@ -50998,20 +51067,6 @@
      "ops": [
       "FRP",
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
-   "name": "Huawei Matepad T",
-   "code": "KOB2-L03",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
      ]
     }
    ]
@@ -51099,6 +51154,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei NEXT",
+   "code": "NEXT",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
       "Reset"
      ]
     }
@@ -51614,20 +51683,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei NEXT",
-   "code": "NEXT",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei P9 lite",
    "code": "VNS-TL00",
    "tools": [
@@ -51951,6 +52006,22 @@
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Huawei",
+   "name": "Huawei Maimang 4",
+   "code": "RIO-AL00",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
       "Reset",
       "Flash"
      ]
@@ -58209,22 +58280,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei Y3 2017",
-   "code": "CRO-L22",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Screen Lock"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei Y3II",
    "code": "LUA-U23",
    "tools": [
@@ -63925,22 +63980,6 @@
   },
   {
    "brand": "Huawei",
-   "name": "Huawei Maimang 4",
-   "code": "RIO-AL00",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Huawei",
    "name": "Huawei Shot X",
    "code": "ATH-UL16",
    "tools": [
@@ -64823,6 +64862,21 @@
   },
   {
    "brand": "Nokia",
+   "name": "Nokia C12 Pro",
+   "code": "NVA",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Nokia",
    "name": "Nokia 2.2",
    "code": "2.2",
    "tools": [
@@ -64846,21 +64900,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Nokia",
-   "name": "Nokia C12 Pro",
-   "code": "NVA",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -66466,6 +66505,22 @@
   },
   {
    "brand": "Lenovo",
+   "name": "Lenovo Tab M10 HD",
+   "code": "tb-x505f",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
    "name": "Lenovo A6 Note",
    "code": "l19041",
    "tools": [
@@ -66532,6 +66587,22 @@
    "brand": "Lenovo",
    "name": "Lenovo Tab4 10",
    "code": "X304F",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "Lenovo Tab M10",
+   "code": "tb-x605lc",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -66625,6 +66696,22 @@
   },
   {
    "brand": "Lenovo",
+   "name": "Lenovo Tab P11",
+   "code": "tb-j606f",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
    "name": "Lenovo K13 Note",
    "code": "K13 NOTE",
    "tools": [
@@ -66641,8 +66728,8 @@
   },
   {
    "brand": "Lenovo",
-   "name": "Lenovo Tab P11",
-   "code": "tb-j606f",
+   "name": "Lenovo Tab4 10 Plus",
+   "code": "tb-x704f",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -66731,21 +66818,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lenovo",
-   "name": "Lenovo Tab M10 HD",
-   "code": "tb-x505f",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -66855,21 +66927,6 @@
       "FRP",
       "Reset",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lenovo",
-   "name": "Lenovo Tab M10",
-   "code": "tb-x605lc",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -67073,6 +67130,21 @@
       "FRP",
       "Reset",
       "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "Lenovo Tab M10",
+   "code": "tb-x605l",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
      ]
     }
    ]
@@ -67328,8 +67400,8 @@
   },
   {
    "brand": "Lenovo",
-   "name": "Lenovo Tab4 10 Plus",
-   "code": "X704L",
+   "name": "Lenovo Yoga Tablet 3 10",
+   "code": "yt3-x50m",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -67344,8 +67416,8 @@
   },
   {
    "brand": "Lenovo",
-   "name": "Lenovo Yoga Tablet 3 10",
-   "code": "yt3-x50m",
+   "name": "Lenovo Tab4 10 Plus",
+   "code": "X704L",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -67609,21 +67681,6 @@
   },
   {
    "brand": "Lenovo",
-   "name": "Lenovo Tab M10",
-   "code": "tb-x605l",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lenovo",
    "name": "Lenovo Tab M8 Gen. 3",
    "code": "tb-8506x",
    "tools": [
@@ -67834,6 +67891,22 @@
   },
   {
    "brand": "Lenovo",
+   "name": "Lenovo 小新平板Pro GT",
+   "code": "TB710FU",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
    "name": "Lenovo Idea Tab Pro",
    "code": "TB373FU",
    "tools": [
@@ -67880,22 +67953,6 @@
    "brand": "Lenovo",
    "name": "Lenovo M10",
    "code": "HQ_SDM450 FOR ARM64",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lenovo",
-   "name": "Lenovo 小新平板Pro GT",
-   "code": "TB710FU",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -68090,20 +68147,6 @@
   },
   {
    "brand": "Lenovo",
-   "name": "Lenovo Tab4 10 Plus",
-   "code": "X704V",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lenovo",
    "name": "Lenovo Tab M7",
    "code": "7305X",
    "tools": [
@@ -68113,6 +68156,20 @@
      "ops": [
       "FRP",
       "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "Lenovo Tab4 10 Plus",
+   "code": "X704V",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
      ]
     }
    ]
@@ -68224,6 +68281,21 @@
   },
   {
    "brand": "Lenovo",
+   "name": "Lenovo Tab4 8 Rel",
+   "code": "TB-8X04F",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
    "name": "Lenovo Z5",
    "code": "JD2018",
    "tools": [
@@ -68241,21 +68313,6 @@
    "brand": "Lenovo",
    "name": "Lenovo Tab M10 Plus",
    "code": "tb-x606fa",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lenovo",
-   "name": "Lenovo Tab4 8 Rel",
-   "code": "TB-8X04F",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -68682,6 +68739,21 @@
   },
   {
    "brand": "Lenovo",
+   "name": "Lenovo Tab M10",
+   "code": "tb-x605fc",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
    "name": "Lenovo Tab M10 HD",
    "code": "tb-x306fa",
    "tools": [
@@ -68700,21 +68772,6 @@
    "brand": "Lenovo",
    "name": "Lenovo A7",
    "code": "ak47",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lenovo",
-   "name": "Lenovo Tab M10",
-   "code": "tb-x605fc",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -68789,6 +68846,21 @@
   },
   {
    "brand": "Lenovo",
+   "name": "Lenovo Tab M7 (3rd Gen)",
+   "code": "7306F",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
    "name": "Lenovo Yoga Smart Tab",
    "code": "yt-x705x",
    "tools": [
@@ -68812,21 +68884,6 @@
      "ops": [
       "FRP",
       "Flash"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lenovo",
-   "name": "Lenovo Tab M7 (3rd Gen)",
-   "code": "7306F",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -68951,20 +69008,6 @@
   },
   {
    "brand": "Lenovo",
-   "name": "Lenovo A6000",
-   "code": "KRAFT-A6000",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lenovo",
    "name": "Lenovo Yoga Smart Tab",
    "code": "yt-x705l",
    "tools": [
@@ -68973,6 +69016,20 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "Lenovo A6000",
+   "code": "KRAFT-A6000",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "Reset"
      ]
     }
    ]
@@ -69001,22 +69058,6 @@
      "mode": "Auto-detect",
      "ops": [
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lenovo",
-   "name": "Lenovo Tab4 10 Plus",
-   "code": "tb-x704f",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
      ]
     }
    ]
@@ -69198,6 +69239,20 @@
    "brand": "Lenovo",
    "name": "Lenovo Phab",
    "code": "PB1-750P",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lenovo",
+   "name": "Lenovo Tab V7",
+   "code": "PB-6505Y",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -70244,6 +70299,21 @@
   },
   {
    "brand": "Lava",
+   "name": "Lava Z3",
+   "code": "Z3_UP",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lava",
    "name": "Lava Q5008",
    "code": "LXX519",
    "tools": [
@@ -70266,21 +70336,6 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lava",
-   "name": "Lava Z3",
-   "code": "Z3_UP",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
      ]
     }
    ]
@@ -70359,6 +70414,21 @@
   },
   {
    "brand": "Lava",
+   "name": "Lava Z3",
+   "code": "Z3_UP_2",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lava",
    "name": "Lava Blaze 3 5G",
    "code": "LXX511",
    "tools": [
@@ -70403,20 +70473,6 @@
    "brand": "Lava",
    "name": "Lava Z51",
    "code": "LN9810",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lava",
-   "name": "Lava Z3",
-   "code": "Z3_UP_2",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -70541,6 +70597,20 @@
   },
   {
    "brand": "Lava",
+   "name": "Lava Blaze Duo",
+   "code": "LXX515",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Lava",
    "name": "Lava Z100",
    "code": "Z100",
    "tools": [
@@ -70557,20 +70627,6 @@
    "brand": "Lava",
    "name": "Lava Iris 52",
    "code": "LH9810",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Lava",
-   "name": "Lava Blaze Duo",
-   "code": "LXX515",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -71283,6 +71339,20 @@
    ]
   },
   {
+   "brand": "Nothing",
+   "name": "Nothing Phone (2a) Plus",
+   "code": "PACMANPRO",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
    "brand": "Micromax",
    "name": "Micromax In 1b",
    "code": "E7533",
@@ -71509,8 +71579,8 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL 403",
-   "code": "t431a",
+   "name": "TCL 503",
+   "code": "t442j",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -71525,8 +71595,8 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL 503",
-   "code": "t442j",
+   "name": "TCL 403",
+   "code": "t431a",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -71698,7 +71768,7 @@
   {
    "brand": "Tcl",
    "name": "TCL Alcatel 1V",
-   "code": "5001A",
+   "code": "5001a",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -71815,22 +71885,6 @@
      "ops": [
       "FRP",
       "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Tcl",
-   "name": "TCL Axel (5004r)",
-   "code": "ALCATEL_5004R",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset",
-      "Flash"
      ]
     }
    ]
@@ -72149,6 +72203,22 @@
   },
   {
    "brand": "Tcl",
+   "name": "TCL Axel (5004r)",
+   "code": "ALCATEL_5004R",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tcl",
    "name": "TCL Alcatel A31 Pro",
    "code": "t451a",
    "tools": [
@@ -72438,8 +72508,8 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL Alcatel 1S",
-   "code": "5024d",
+   "name": "TCL 501",
+   "code": "BEE_ONE",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -72453,8 +72523,8 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL 501",
-   "code": "BEE_ONE",
+   "name": "TCL Alcatel 1S",
+   "code": "5024d",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -72572,6 +72642,21 @@
   },
   {
    "brand": "Tcl",
+   "name": "TCL L10",
+   "code": "FARADAY",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tcl",
    "name": "TCL Tab 10 HD",
    "code": "9160G",
    "tools": [
@@ -72617,21 +72702,6 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL L10",
-   "code": "FARADAY",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Tcl",
    "name": "TCL TAB 10 FHD 4G",
    "code": "9060G",
    "tools": [
@@ -72662,8 +72732,8 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL Tbd",
-   "code": "ALCATEL_5059R",
+   "name": "TCL Tab 10s 4G 2022",
+   "code": "9080g",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -72677,8 +72747,8 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL Tab 10s 4G 2022",
-   "code": "9080g",
+   "name": "TCL Tbd",
+   "code": "ALCATEL_5059R",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -72759,6 +72829,22 @@
      "mode": "Auto-detect",
      "ops": [
       "FRP",
+      "Flash"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tcl",
+   "name": "TCL Alcatel Lumos",
+   "code": "ALCATEL_5004C",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset",
       "Flash"
      ]
     }
@@ -73155,8 +73241,8 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL 5056e",
-   "code": "POP455C",
+   "name": "TCL Idol 3",
+   "code": "IDOL3",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -73170,8 +73256,8 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL Idol 3",
-   "code": "IDOL3",
+   "name": "TCL 5056e",
+   "code": "POP455C",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -73495,15 +73581,14 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL Alcatel Lumos",
-   "code": "ALCATEL_5004C",
+   "name": "TCL Alcatel 6055u",
+   "code": "IDOL4",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "FRP",
-      "Flash"
+      "FRP"
      ]
     }
    ]
@@ -73539,14 +73624,15 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL Alcatel 6055u",
-   "code": "IDOL4",
+   "name": "TCL C9 Plus",
+   "code": "VENICE",
    "tools": [
     {
      "t": "Chimera Tool",
      "mode": "Auto-detect",
      "ops": [
-      "FRP"
+      "FRP",
+      "Reset"
      ]
     }
    ]
@@ -73598,21 +73684,6 @@
    "brand": "Tcl",
    "name": "TCL Alcatel 5x",
    "code": "5060d",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP",
-      "Reset"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Tcl",
-   "name": "TCL C9 Plus",
-   "code": "VENICE",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -74306,6 +74377,21 @@
   },
   {
    "brand": "Tcl",
+   "name": "TCL L10+",
+   "code": "5130I",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP",
+      "Reset"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tcl",
    "name": "TCL 3l",
    "code": "5039D_EEA",
    "tools": [
@@ -74352,6 +74438,34 @@
    "brand": "Tcl",
    "name": "TCL 1c",
    "code": "5003U",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tcl",
+   "name": "TCL 10 Pro",
+   "code": "5090Y",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Tcl",
+   "name": "TCL Tab 10l Gen 2",
+   "code": "FREYR_10_1_WIFI",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -74434,20 +74548,6 @@
   },
   {
    "brand": "Tcl",
-   "name": "TCL 10 Pro",
-   "code": "5090Y",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Tcl",
    "name": "TCL Alcatel U5",
    "code": "5044D",
    "tools": [
@@ -74478,20 +74578,6 @@
    "brand": "Tcl",
    "name": "TCL 9015w",
    "code": "PIXI4-7_4G_TMO",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Tcl",
-   "name": "TCL Tab 10l Gen 2",
-   "code": "FREYR_10_1_WIFI",
    "tools": [
     {
      "t": "Chimera Tool",
@@ -75629,6 +75715,20 @@
   },
   {
    "brand": "Asus",
+   "name": "ASUS Zenfone Ar",
+   "code": "A002_1",
+   "tools": [
+    {
+     "t": "Chimera Tool",
+     "mode": "Auto-detect",
+     "ops": [
+      "FRP"
+     ]
+    }
+   ]
+  },
+  {
+   "brand": "Asus",
    "name": "ASUS Zenfone Selfie (Zd551kl)",
    "code": "Z00U_1",
    "tools": [
@@ -75646,20 +75746,6 @@
    "brand": "Asus",
    "name": "ASUS Zenfone 3 Zoom (Ze553kl)",
    "code": "Z01H_1",
-   "tools": [
-    {
-     "t": "Chimera Tool",
-     "mode": "Auto-detect",
-     "ops": [
-      "FRP"
-     ]
-    }
-   ]
-  },
-  {
-   "brand": "Asus",
-   "name": "ASUS Zenfone Ar",
-   "code": "A002_1",
    "tools": [
     {
      "t": "Chimera Tool",
